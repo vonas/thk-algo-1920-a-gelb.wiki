@@ -1,1 +1,17 @@
-Welcome to the A_Gelb_ALGO1920 wiki!!
+Dies ist das Inhaltsverzeichnis mit Links
+
+[[Titelseite]]
+
+[[Einleitung]]
+
+[[Definition der Lernziele]]
+
+[[Grundlagen]]
+
+[[Hauptteil]]
+
+[[Dokumentation der Implementierung]]
+
+[[Literaturliste zur Recherche]]
+
+[[Literaturverzeichnis]]
