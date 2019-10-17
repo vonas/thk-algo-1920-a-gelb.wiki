@@ -7,14 +7,20 @@ Informatik</br>
 Wintersemester 2019/2020</br>
 </br> 
 </br>
-(Thema)</br>
+Minimum-Cost-Spanning Trees (MCST)</br>
 </br>
-Teilnehmer (Vorname, Nachname, KEINE Matrikelnummern)</div>
+Teilnehmer</br>
+Tadeg Jonas van den Berg</br>
+Jennifer Sarah Sümnik</br>
+Edis Vilja</br>
+Igor Queiroz da Silva</br>
+Tom Schneider</br>
+</div>
 </br>
 </br>
 </br>
 </br>
 </br>
 <div style="text-align:right">
-Gummersbach, den .....
+Gummersbach, den 17.10.2019
 </div>
