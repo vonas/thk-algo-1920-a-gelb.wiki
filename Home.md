@@ -4,7 +4,7 @@ Dies ist das Inhaltsverzeichnis mit Links
 
 1. [[Einleitung]]
 
-[[Definition der Lernziele]]
+..*[[Definition der Lernziele]]
 
 [[Grundlagen]]
 
