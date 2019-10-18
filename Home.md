@@ -2,7 +2,7 @@ Dies ist das Inhaltsverzeichnis mit Links
 
 [[Titelseite]]
 
-[[Einleitung]]
+1. [[Einleitung]]
 
 [[Definition der Lernziele]]
 
