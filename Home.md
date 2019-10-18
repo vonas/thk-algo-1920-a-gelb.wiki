@@ -4,10 +4,9 @@ Dies ist das Inhaltsverzeichnis mit Links
 
 1. [[Einleitung]]
 
-..*1. [[Definition der Lernziele]]
+[[Definition der Lernziele]]
 
 [[Grundlagen]]
-1. test
 
 [[Hauptteil]]
 
