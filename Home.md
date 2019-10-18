@@ -4,14 +4,14 @@ Dies ist das Inhaltsverzeichnis mit Links
 
 1. [[Einleitung]]
 
-[[Definition der Lernziele]]
+2. [[Definition der Lernziele]]
 
-[[Grundlagen]]
+3. [[Grundlagen]]
 
-[[Hauptteil]]
+4. [[Hauptteil]]
 
-[[Dokumentation der Implementierung]]
+5. [[Dokumentation der Implementierung]]
 
-[[Literaturliste zur Recherche]]
+6. [[Literaturliste zur Recherche]]
 
-[[Literaturverzeichnis]]
+7. [[Literaturverzeichnis]]
