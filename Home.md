@@ -7,7 +7,7 @@ Dies ist das Inhaltsverzeichnis mit Links
 [[Definition der Lernziele]]
 
 [[Grundlagen]]
---test
+1. test
 
 [[Hauptteil]]
 
