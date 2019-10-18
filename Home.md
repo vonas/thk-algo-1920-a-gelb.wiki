@@ -3,7 +3,7 @@ Dies ist das Inhaltsverzeichnis mit Links
 [[Titelseite]]
 
 1. [[Einleitung]]
-/-- [[Test]]
+  - [[Test]]
 
 2. [[Definition der Lernziele]]
 
