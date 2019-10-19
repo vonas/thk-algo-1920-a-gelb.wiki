@@ -1,2 +1,1 @@
-* Thing
-  * Other thing
+* [Titelseite](Home)
