@@ -1,4 +1,4 @@
-Inhalt
+<p style="text-align: center">**Inhaltsverzeichnis**</p>
 ---
 <br />
 
