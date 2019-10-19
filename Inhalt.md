@@ -1,7 +1,6 @@
-* [[Einleitung]]: Beschreibung
-* [[Definition der Lernziele]]
-* [[Grundlagen]]
-* [[Hauptteil]]
-* [[Dokumentation der Implementierung]]
-* [[Literaturliste zur Recherche]]
-* [[Literaturverzeichnis]]
+<p style="text-align: center; font-size: 75%">Inhaltsverzeichnis</p>
+---
+
+<br />
+
+* [[Einleitung]]: Beschreibung der Aufgabenstellung
