@@ -7,6 +7,6 @@
 </tr>
 <tr>
 <td style="padding-bottom: 0; border: none; text-align: right">[[Lernziele]]</td>
-<td style="padding-bottom: 0; border: none">Die Lernziele, relevante Fakten und wichtige Konzepte</td>
+<td style="padding-bottom: 0; border: none">Lernziele, relevante Fakten und wichtige Konzepte</td>
 </tr>
 </table>
