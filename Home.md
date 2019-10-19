@@ -55,8 +55,10 @@ Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
 
 <br />
 <br />
+<br />
+<br />
 
-<table style="margin: 0 0 0 auto; border-right: none; border-radius: 0">
+<table style="margin: 0 auto 0 auto; border-right: none; border-radius: 0">
 <tr>
 <td style="border: none; padding: 0">
 [
