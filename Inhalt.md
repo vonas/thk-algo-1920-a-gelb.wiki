@@ -1,8 +1,5 @@
 <p style="text-align: center; font-size: 125%; color: #888">**Inhaltsverzeichnis**</p>
-
-  
 ---
-
 <br />
 
 <table style="margin: 0 auto 0 auto; border: none; padding: 0">
