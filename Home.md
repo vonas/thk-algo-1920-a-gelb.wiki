@@ -2,11 +2,9 @@
 Leider ist sehr viel Redundanz nötig um u.a. unten stehende Tabelle zu formatieren, allerdings lässt sich das meines Wissens nach mit den Möglichkeiten dieses Wikis nicht verhindern.
 -->
 
-<p style="text-align: center">
-<span style="line-height: 1">
+<p style="text-align: center; line-height: 1.25">
 <span style="font-size: 125%">Algorithmik-Praktikum</span><br />
 <span style="font-size: 90%; color: #999">*Informatik, Wintersemester 2019/20*</span><br />
-</span>
 </p>
 
 <table style="margin: 0 auto 0 auto">
