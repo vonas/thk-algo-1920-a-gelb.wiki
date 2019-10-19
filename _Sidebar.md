@@ -8,5 +8,5 @@
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
-**[Literaturverzeichnis](../)**  
-&emsp;**∙** **[Liste mit allen Literaturen](../)**
+**[Literaturverzeichnis](../Literatur)**  
+&emsp;**∙** **[Liste mit allen Literaturen](../Literaturliste)**
