@@ -7,7 +7,7 @@
 <tr>
 <td style="border: none">
 <div style="max-width: 90ex">
-<img alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
+<img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
 <div style="padding: 0 5em; text-align: center; font-family: serif">**Abb. 1**: Prims Beispiel eines Netzwerks mit minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (1958).</div>
 </div>
 </td>
