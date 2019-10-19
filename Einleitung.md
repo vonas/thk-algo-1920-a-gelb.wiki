@@ -11,6 +11,18 @@ Außerdem befassen wir uns mit Priority-Queues und welche Rolle sie im Bezug auf
 <td style="border: none; padding: 0">
 [
 <div style="font-size: 80%; padding: 0.25em">
+&nbsp;Inhaltsverzeichnis&nbsp;<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">←</span>
+</div>
+](../Inhalt)
+</td>
+</tr>
+</table>
+
+<table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
+<tr>
+<td style="border: none; padding: 0">
+[
+<div style="font-size: 80%; padding: 0.25em">
 <span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Lernziele&nbsp;
 </div>
 ](../Lernziele)
