@@ -1,4 +1,4 @@
-<p style="text-align: center; font-size: 125%; color: #888">**Inhaltsverzeichnis**</p>
+Inhalt
 ---
 <br />
 
