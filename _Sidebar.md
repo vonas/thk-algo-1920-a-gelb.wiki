@@ -3,13 +3,13 @@
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
-**[Einleitung](../Einleitung)**  
+**[<u>Einleitung</u>](../Einleitung)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
-**<span style="color: #777">Algorithmen</span>**  
+**<span style="color: #777"><u>Algorithmen</u></span>**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
 &emsp;**∙** **[Joseph B. Kruskal](../Kruskal)**  
-**[Fazit & Lernziele](../Lernziele)**
+**[<u>Fazit & Lernziele</u>](../Lernziele)**
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
