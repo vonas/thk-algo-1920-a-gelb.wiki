@@ -5,3 +5,8 @@
 
 **[Einleitung](../Einleitung)**  
 **[Lernziele](../Lernziele)**
+
+<p style="width: 100%; border-bottom: 1px solid #eee"></p>
+
+**[Literaturverzeichnis](../)**  
+&emsp;◦ **[Liste mit allen Literaturen](../)**
