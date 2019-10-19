@@ -52,3 +52,16 @@ Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
 </tr>
 </table>
 </div>
+
+<br />
+<br />
+
+<a href="../Inhalt" style="cursor: pointer">
+<table style="margin: 0 0 0 auto; font-size: 80%; border-left: none; border-right: none; border-radius: 0">
+<tr>
+<td style="border: none; padding: 1px">
+&nbsp;**>**&nbsp;Weiter: Inhaltsverzeichnis&nbsp;
+</td>
+</tr>
+</table>
+</a>
