@@ -2,7 +2,10 @@
 
 Bei diesem Thema geht es darum einen sogenannten minimal aufspannenden Baum auf Grundlage eines gegebenen Graphen zu erzeugen. Dabei liegt der Fokus auf den Entdeckungen und Entwicklungen der Mathematiker Robert C. Prim und Joseph B. Kruskal. 
 
+**<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**  
+* Weitere Ausführungen über das Thema und die Aufgabenstellung
 
+<br />
 
 ---
 
