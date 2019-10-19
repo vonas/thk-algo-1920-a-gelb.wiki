@@ -61,7 +61,7 @@ Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
 <td style="border: none; padding: 0">
 [
 <div style="background-color: rgb(0, 0, 0, 0.02); font-size: 80%; padding: 0.5em">
-&nbsp;**>**&nbsp;Weiter: Inhaltsverzeichnis&nbsp;
+&nbsp;**>**&nbsp;Inhaltsverzeichnis&nbsp;
 </div>
 ](../Inhalt)
 </td>
