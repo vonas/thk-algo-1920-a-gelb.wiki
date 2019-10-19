@@ -52,10 +52,3 @@ Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
 </tr>
 </table>
 </div>
-
-<br />
-
-<p style="font-size: 90%">
-*Gummersbach,*<br />
-<span style="padding-left: 1em">*den 19.10.2019*</span>
-</p>
