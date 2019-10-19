@@ -3,14 +3,12 @@
 * Was ist ein minimal aufspannender Baum?
 * 
 
-<table style="margin: 0 auto; border: "
+<table style="margin: 0 auto; border: none"
 <tr>
-<td style="border: ">
+<td style="border: none">
 <div style="max-width: 90ex">
 <img alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
-
-
-
+<p style="width: 100%; border-bottom: 1px solid #eee"></p>
 <div style="padding: 0 5em; text-align: center; font-family: serif">**Abb. 1**: Beispiel eines Netzwerks anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (1958).</div>
 </div>
 </td>
