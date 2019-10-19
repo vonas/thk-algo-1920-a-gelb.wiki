@@ -3,7 +3,7 @@
 <p style="font-family: 'Times New Roman'; text-align: center">— *Primärliteratur* —</p>
 
 * Prim, R. C. (8. Mai 1957). "Shortest Connection Networks And Some Generalizations". Abgerufen am 19.10.2019, von http://bioinfo.ict.ac.cn/~dbu/AlgorithmCourses/Lectures/Prim1957.pdf
-* Kruskal, J. B. (1. Januar 1956), "On The Shortest Spanning Subtree Of A Graph And The Traveling Salesman Problem". Abgerufen am 19.10.2010, von https://pdfs.semanticscholar.org/b9bf/4f6ca9f644e4cd44dff97d668c38d51e1027.pdf, Hauptseite: https://www.semanticscholar.org/paper/a6547a35e3a87a65347e2cf077ef6f1aac278a39
+* Kruskal, J. B. (1. Januar 1956), "On The Shortest Spanning Subtree Of A Graph And The Traveling Salesman Problem". Abgerufen am 19.10.2010, von https://pdfs.semanticscholar.org/b9bf/4f6ca9f644e4cd44dff97d668c38d51e1027.pdf, https://www.semanticscholar.org/paper/a6547a35e3a87a65347e2cf077ef6f1aac278a39
 
 <br />
 <br />
