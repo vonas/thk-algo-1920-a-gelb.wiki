@@ -1,6 +1,5 @@
-Dies ist das Inhaltsverzeichnis mit Links
-
-[[Titelseite]]
+* [[Einleitung]] - Beschreibung
+* []
 
 1. [[Einleitung]]
 
