@@ -1,5 +1,7 @@
-<p style="text-align: center; font-size: 75%">Inhaltsverzeichnis</p>
+<p style="text-align: center; font-size: 150%">**Inhaltsverzeichnis**</p>
 
+  
+---
 
 <br />
 
