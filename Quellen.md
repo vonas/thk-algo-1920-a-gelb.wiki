@@ -12,7 +12,7 @@
 <td style="border: none; padding: 0">
 [
 <div style="font-size: 80%; padding: 0.25em">
-<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Literaturverzeichnis&nbsp;
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">←</span>&nbsp;Literaturverzeichnis&nbsp;
 </div>
 ](../Literatur)
 </td>
