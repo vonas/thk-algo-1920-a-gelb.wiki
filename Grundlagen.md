@@ -10,9 +10,9 @@
 <td style="border: none; padding: 0">
 [
 <div style="font-size: 80%; padding: 0.25em">
-<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Grundlagen&nbsp;
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Beispiele&nbsp;
 </div>
-](../Grundlagen)
+](../Praktische Relevanz & Beispiele)
 </td>
 </tr>
 </table>
