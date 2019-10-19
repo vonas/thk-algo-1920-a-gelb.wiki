@@ -10,9 +10,9 @@
 
 ---
 
-* Primärliteratur
- * Welches ist das Werk (Paper, Artikel, Buch etc.), in dem Ihr Thema zuerst veröffentlicht wurde? (Nicht wundern, wenn diese teilweise sehr weit zurückgehen.)
- * Falls nicht verfügbar, welches ist das Standardwerk zu Ihrem Thema?
+* ~~Primärliteratur~~
+ * ~~Welches ist das Werk (Paper, Artikel, Buch etc.), in dem Ihr Thema zuerst veröffentlicht wurde? (Nicht wundern, wenn diese teilweise sehr weit zurückgehen.)~~
+ * ~~Falls nicht verfügbar, welches ist das Standardwerk zu Ihrem Thema?~~
 * Weitere Bücher
 * Artikel
 * Papers/Konferenzbeiträge
