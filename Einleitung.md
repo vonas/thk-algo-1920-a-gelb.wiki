@@ -1,6 +1,6 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Einleitung**</p>
 
-Bei dem Thema "Minimum-Cost Spanning Trees" (kurz MCST oder MST) geht es darum einen minimal aufspannenden Baum auf Grundlage eines gegebenen Graphen zu erzeugen. Dabei liegt der Fokus auf den Entdeckungen und Entwicklungen der Mathematiker Robert C. Prim und Joseph B. Kruskal.
+Bei diesem Thema geht es darum einen sogenannten minimal aufspannenden Baum auf Grundlage eines gegebenen Graphen zu erzeugen. Dabei liegt der Fokus auf den Entdeckungen und Entwicklungen der Mathematiker Robert C. Prim und Joseph B. Kruskal. 
 
 
 
