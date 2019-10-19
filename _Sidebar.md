@@ -1,3 +1,3 @@
 **[Cover](../Home)**  
-~~&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~~  
+~~&emsp;&emsp;&emsp;&emsp;&emsp;~~  
 **[Inhaltsverzeichnis](../Inhalt)**
