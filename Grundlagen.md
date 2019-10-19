@@ -1,3 +1,7 @@
+Grundlagen
+
+---
+
 * Grundlagen aufbereitet?
 * Bezug zur Primärliteratur?
 * Geben Sie sich nicht mit einer einzigen Quelle zufrieden, suchen und vergleichen Sie (zu Ihrem eigenen Verständnis) mehrere Quellen.
