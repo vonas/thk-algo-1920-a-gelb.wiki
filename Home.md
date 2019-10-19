@@ -56,12 +56,14 @@ Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
 <br />
 <br />
 
-<a href="git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/Inhalt" style="cursor: pointer">
-<table style="margin: 0 0 0 auto; font-size: 80%; border-left: none; border-right: none; border-radius: 0">
+<table style="margin: 0 0 0 auto; border-right: none; border-radius: 0">
 <tr>
-<td style="border: none; padding: 1px">
+<td style="border: none; padding: 0">
+[
+<div style="background-color: rgb(0, 0, 0, 0.02); font-size: 80%; padding: 0.5em">
 &nbsp;**>**&nbsp;Weiter: Inhaltsverzeichnis&nbsp;
+</div>
+](#)
 </td>
 </tr>
 </table>
-</a>
