@@ -1,3 +1,3 @@
 **[Titelseite](../Home)**  
-~~&emsp;&emsp;&emsp;&emsp;&emsp;~~  
-**[Inhaltsverzeichnis](../Inhalt)**
+**[Inhaltsverzeichnis](../Inhalt)**  
+~~&emsp;&emsp;&emsp;&emsp;&emsp;~~
