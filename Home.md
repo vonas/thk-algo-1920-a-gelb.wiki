@@ -3,7 +3,7 @@ Leider ist sehr viel Redundanz nötig um u.a. unten stehende Tabelle zu formatie
 -->
 
 <p style="text-align: center; line-height: 1.25">
-<span style="font-size: 125%">Algorithmik-Praktikum</span><br />
+<span style="font-size: 125%; color: #777">**Algorithmik-Praktikum**</span><br />
 <span style="font-size: 90%; color: #999">*Informatik, Wintersemester 2019/20*</span><br />
 </p>
 
