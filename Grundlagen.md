@@ -10,7 +10,7 @@
 <td style="border: none; text-align: center">
 <div style="max-width: 100ex">
 <img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 1**: Beispiel eines Netzwerks mit minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika. (Prim, 1957, S. 2)</div>
+<div style="padding: 0 5em; text-align: center">**Abb. 1**: Beispiel eines Netzwerks minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (damals 48).<br />(Prim, 1957, S. 2)</div>
 </div>
 </td>
 </tr>
