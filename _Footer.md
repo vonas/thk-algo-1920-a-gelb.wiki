@@ -1,4 +1,4 @@
-<div style="margin: 0em 0em; display: flex; justify-content: space-between">
+<div style="margin-right: 2em; display: flex; justify-content: space-between">
 <p>
 <a href="#">Nach oben</a>&nbsp;|&nbsp;<a href="#">Zurück zum Inhaltsverzeichnis</a>
 </p>
