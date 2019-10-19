@@ -8,7 +8,7 @@
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
 **<span style="color: #777">Algorithmen</span>**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
-&emsp;**∙** **[Joseph B. Kruskal](../Prim)**  
+&emsp;**∙** **[Joseph B. Kruskal](../Kruskal)**  
 **[Fazit & Lernziele](../Lernziele)**
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
