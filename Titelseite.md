@@ -11,7 +11,7 @@ Leider ist sehr viel Redundanz nötig um u.a. unten stehende Tabelle zu formatie
 
 <table style="margin: 0 auto 0 auto">
 <tr>
-<td><span style="font-size: 140%; font-family: monospace">**Minimum-Cost Spanning Trees**</span></td>
+<td style="text-align: center"><span style="font-size: 140%; font-family: monospace">**Minimum-Cost Spanning Trees**</span></td>
 <tr>
 </table>
 
