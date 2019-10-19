@@ -56,7 +56,7 @@ Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
 <br />
 <br />
 
-<a href="/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/Inhalt" style="cursor: pointer">
+<a href="git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/Inhalt" style="cursor: pointer">
 <table style="margin: 0 0 0 auto; font-size: 80%; border-left: none; border-right: none; border-radius: 0">
 <tr>
 <td style="border: none; padding: 1px">
