@@ -1,4 +1,4 @@
-<p style="text-align: center; font-size: 150%; border-bottom: 1px solid #eee">**Inhaltsverzeichnis**</p>
+<p style="text-align: center; font-size: 150%; color: #999 border-bottom: 1px solid #eee">**Inhaltsverzeichnis**</p>
 
 <br />
 
