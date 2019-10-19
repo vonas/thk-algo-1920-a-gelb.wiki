@@ -1,26 +1,61 @@
-<div style="text-align:center">Algorithmik-Praktikum</br>
-</br>
-</br>
-</br>
-Informatik</br>
-</br>
-Wintersemester 2019/2020</br>
-</br> 
-</br>
-Minimum-Cost-Spanning Trees (MCST)</br>
-</br>
-Teilnehmer</br>
-Tadeg Jonas van den Berg</br>
-Jennifer Sarah Sümnik</br>
-Edis Vilja</br>
-Igor Queiroz da Silva</br>
-Tom Schneider</br>
+<!--
+Leider ist sehr viel Redundanz nötig um u.a. unten stehende Tabelle zu formatieren, allerdings lässt sich das meines Wissens nach mit den Möglichkeiten dieses Wikis nicht verhindern.
+-->
+
+<p style="text-align: center">
+<span style="line-height: 1">
+<span style="font-size: 125%">Algorithmik-Praktikum</span><br />
+<span style="font-size: 90%; color: #999">*Informatik, Wintersemester 2019/20*</span><br />
+</span>
+</p>
+
+<table style="margin: 0 auto 0 auto">
+<tr>
+<td><span style="font-size: 140%; font-family: monospace">**Minimum-Cost Spanning Trees**</span></td>
+<tr>
+</table>
+
+<br />
+
+---
+
+<table style="border: none; margin: 0 auto 0 auto">
+<tr>
+<td style="padding: 0px; border: none; text-align: right">
+<span style="color: #999">**Igor**</span> Queiroz&nbsp;
+</td>
+<td style="padding: 0px; border: none">*da Silva*</td>
+</tr>
+<tr>
+<td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
+<span style="color: #999">**Tom**<span style="color: #999">&nbsp;
+</td>
+<td style="padding: 0px; padding-top: 1px; border: none">*Schneider*</td>
+</tr>
+<tr>
+<td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
+<span style="color: #999">**Jennifer**</span> Sarah&nbsp;
+</td>
+<td style="padding: 0px; padding-top: 1px; border: none">*Sümnik*</td>
+</tr>
+<tr>
+<td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
+Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
+</td>
+<td style="padding: 0px; padding-top: 1px; border: none">*van den Berg*</td>
+</tr>
+<tr>
+<td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
+<span style="color: #999">**Edis**</span>&nbsp;
+</td>
+<td style="padding: 0px; padding-top: 1px; border: none">*Vilja*</td>
+</tr>
+</table>
 </div>
-</br>
-</br>
-</br>
-</br>
-</br>
-<div style="text-align:right">
-Gummersbach, den 17.10.2019
-</div>
+
+<br />
+
+<p style="font-size: 90%">
+*Gummersbach,*<br />
+<span style="padding-left: 1em">*den 19.10.2019*</span>
+</p>
