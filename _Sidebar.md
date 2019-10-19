@@ -1,2 +1,2 @@
-**[Titelseite](../Home)**  
+**[Cover](../Home)**  
 **[Inhaltsverzeichnis](../Inhalt)**
