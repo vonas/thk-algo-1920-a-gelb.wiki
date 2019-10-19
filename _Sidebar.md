@@ -4,7 +4,8 @@
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
 **[Einleitung](../Einleitung)**  
-**[Grundlagen](../Grundlagen)**  
+&emsp;**∙** **[Grundlagen](../Grundlagen)**  
+&emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
 **[Lernziele](../Lernziele)**
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
