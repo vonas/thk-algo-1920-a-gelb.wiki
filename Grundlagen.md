@@ -5,6 +5,19 @@
 
 <br />
 
+<table style="margin: 0 auto; border: none; font-family: serif"
+<tr>
+<td style="border: none; text-align: center">
+<div style="max-width: 100ex">
+<img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
+<div style="padding: 0 5em; text-align: center">**Abb. 1**: Beispiel eines Netzwerks mit minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika. (Prim, 1957, S. 2)</div>
+</div>
+</td>
+</tr>
+</table>
+
+<br />
+
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
 <td style="border: none; padding: 0">
