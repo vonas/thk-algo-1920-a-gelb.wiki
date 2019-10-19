@@ -1,4 +1,4 @@
-<p style="text-align: center">**Inhaltsverzeichnis**</p>
+<div style="text-align: center">**Inhaltsverzeichnis**</div>
 ---
 <br />
 
