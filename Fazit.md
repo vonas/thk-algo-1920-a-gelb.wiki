@@ -2,6 +2,8 @@
 
 **<span style="color: pink; background-color: #555; padding: 3px; border-radius: 5px">NOTE</span>** Sollte meiner Meinung nach eher am Ende stehen, da man sich erstmal in das Thema hineinlesen sollte bevor man sich damit auseinandersetzt was jetzt eigentlich die wichtigsten Aspekte sind die man am Ende mitgenommen haben sollte.
 
+<br />
+
 ---
 
 * Was sind die relevanten Fakten die man über Ihr Thema wissen sollte?
