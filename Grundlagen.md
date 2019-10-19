@@ -3,7 +3,7 @@
 * Was ist ein minimal aufspannender Baum?
 * 
 
-![File->Project from VC->Git](docs/import.png "Import Git Project")
+![File > New > Project from Version Control...](https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/import.png "Import Git Project")
 
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
