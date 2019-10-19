@@ -1,6 +1,9 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Grundlagen**</p>
 
+* Was ist ein minimal aufspannender Baum?
+* 
 
+![File->Project from VC->Git](docs/import.png "Import Git Project")
 
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
