@@ -3,7 +3,21 @@
 * Was ist ein minimal aufspannender Baum?
 * 
 
-![File > New > Project from Version Control...](https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/import.png "Import Git Project")
+<table style="margin: 0 auto; border: "
+<tr>
+<td style="border: ">
+<div style="max-width: 90ex">
+<img alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
+
+
+
+<div style="padding: 0 5em; text-align: center; font-family: serif">**Abb. 1**: Beispiel eines Netzwerks anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (1958).</div>
+</div>
+</td>
+</tr>
+</table>
+
+<br />
 
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
