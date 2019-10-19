@@ -2,8 +2,6 @@
 Leider ist sehr viel Redundanz nötig um u.a. unten stehende Tabelle zu formatieren, allerdings lässt sich das meines Wissens nach mit den Möglichkeiten dieses Wikis nicht verhindern.
 -->
 
-<a name="top"></a>
-
 <p style="text-align: center">
 <span style="line-height: 1">
 <span style="font-size: 125%">Algorithmik-Praktikum</span><br />
