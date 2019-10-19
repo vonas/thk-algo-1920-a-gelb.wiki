@@ -1,1 +1,1 @@
-Nach oben | Zurück zum Inhaltsverzeichnis
+Nach oben&nbsp;|&nbsp;Zurück zum Inhaltsverzeichnis
