@@ -6,9 +6,9 @@
 **[Einleitung](../Einleitung)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
-**[Algorithmen & Datenstrukturen](../Algorithmen)**  
-&emsp;**∙** **[Prim](../Prim)**  
-&emsp;**∙** **[Algorithmus von Kruskal](../Prim)**  
+**Algorithmen**  
+&emsp;**∙** **[Robert C. Prim](../Prim)**  
+&emsp;**∙** **[Joseph B. Kruskal](../Prim)**  
 **[Fazit & Lernziele](../Lernziele)**
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
