@@ -1,4 +1,4 @@
-<p style="text-align: center; font-size: 150%">**Inhaltsverzeichnis**</p>
+<p style="text-align: center; font-size: 125%">**Inhaltsverzeichnis**</p>
 
   
 ---
