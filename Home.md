@@ -20,9 +20,9 @@ Leider ist sehr viel Redundanz nötig um u.a. unten stehende Tabelle zu formatie
 <table style="border: none; margin: 0 auto 0 auto">
 <tr>
 <td style="padding: 0px; border: none; text-align: right">
-<span style="color: #999">**Igor**</span> Queiroz&nbsp;
+<span style="color: #999">**Igor**</span>&nbsp;
 </td>
-<td style="padding: 0px; border: none">*da Silva*</td>
+<td style="padding: 0px; border: none">*Queiroz da Silva*</td>
 </tr>
 <tr>
 <td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
