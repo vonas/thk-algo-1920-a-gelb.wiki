@@ -6,8 +6,6 @@ Wir befassen uns mit dem ADT Graphen und den beiden MCST-Algorithmen Prim und Kr
 
 Außerdem befassen wir uns mit Priority-Queues und welche Rolle sie im Bezug auf die Laufzeit der beiden Algorithmen spielen.
 
-<br />
-
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
 <td style="border: none; padding: 0">
