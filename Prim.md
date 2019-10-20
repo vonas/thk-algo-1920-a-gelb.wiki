@@ -21,7 +21,7 @@
              </td>
         </tr>
     </table>
-<div style="padding: 0 5em; text-align: center">**Abb. 1**: Beispiel eines minimal spannenden Teilbaums <span style="font-family: serif">**(b)**</span> eines beschrifteten und vollständigen Graphen <span style="font-family: serif">**(a)**</span>.<br />(Prim, 1957, S. 7)</div>
+<div style="padding: 0 4em; text-align: center">**Abb. 1**: Beispiel eines minimal spannenden Teilbaums <span style="font-family: serif">**(b)**</span> eines beschrifteten und vollständigen Graphen <span style="font-family: serif">**(a)**</span>.<br />(Prim, 1957, S. 7)</div>
    </div>
 </td>
 </tr>
@@ -32,9 +32,9 @@
 <table style="margin: 0 auto; border: none; font-family: serif"
 <tr>
 <td style="border: none; text-align: center">
-<div style="max-width: 100ex">
+<div style="max-width: 50ex">
 <img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/distance-table.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 2**: Graph aus Abb. 1(a) als Entfernungstabelle.<br />(Prim, 1957, S. 11)</div>
+<div style="padding: 0 4em; text-align: center">**Abb. 2**: Graph aus Abb. 1(a) als Entfernungstabelle.<br />(Prim, 1957, S. 11)</div>
 </div>
 </td>
 </tr>
@@ -45,9 +45,9 @@
 <table style="margin: 0 auto; border: none; font-family: serif"
 <tr>
 <td style="border: none">
-<div style="max-width: 100ex">
+<div style="max-width: 60ex">
 <img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/network-computation.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 3**: Veraunschaulichung einer systematischen Bestimmung des minimal spannenden Baums aus Abb. 1(b).<br />(Prim, 1957, S. 11)</div>
+<div style="padding: 0 4em; text-align: center">**Abb. 3**: Veraunschaulichung einer systematischen Bestimmung des minimal spannenden Baums aus Abb. 1(b).<br />(Prim, 1957, S. 11)</div>
 </div>
 </td>
 </tr>
