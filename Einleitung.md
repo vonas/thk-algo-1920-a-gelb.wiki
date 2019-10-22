@@ -13,10 +13,10 @@ Wir behandeln die beiden Algorithmen Prim und Kruskal, die möglichst kostengün
 
 Grundvorraussetzung für die Durchführbarkeit beider Algorithmen ist ein ungerichteter, zusammenhängender Ausgangsgraph mit Gewichtung.
 
-Bei der Bearbeitung unseres Themas gehen wir in die grundlegenden Unterschiede beider Algorithmen ein, u.a. deren:
+Bei der Bearbeitung unseres Themas vergleichen wir beide Algorithmen anhand ihrer:
 - Vorgehensweise
-- Eignung nach Anwendungsfall
-- Priority Queues in Bezug auf die Laufzeit
+- Eignung je nach Anwendungsfall
+- Laufzeit bei Verwendung von Priority Queues
 
 Zusammenfassung der Themen:
 - Graph (Abstrakte Datenstruktur)
