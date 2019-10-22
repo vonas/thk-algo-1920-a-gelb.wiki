@@ -9,11 +9,19 @@ Bei diesem Thema geht es darum einen sogenannten minimal aufspannenden Baum auf 
 
 ---
 
-Unser Team behandelt die Erzeugung minimal-spannender Bäume (Minimum-Cost-Spanning-Trees, kurz MCST) auf Graphen.
+Wir behandeln die beiden Algorithmen Prim und Kruskal, die möglichst kostengünstig einen minimalen Spannbaum  (Minimal-Cost-Spanning-Tree, kurz MCST) eines Graphen ermitteln.
 
-Wir befassen uns mit dem ADT Graphen und den beiden MCST-Algorithmen Prim und Kruskal, deren Vorgehensweise, worin sie sich unterscheiden und in welchen Anwendungsfällen welcher Algorithmus besser geeignet ist.
+Grundvorraussetzung für die Durchführbarkeit beider Algorithmen ist ein ungerichteter, zusammenhängender Ausgangsgraph mit Gewichtung.
 
-Außerdem befassen wir uns mit Priority-Queues und welche Rolle sie im Bezug auf die Laufzeit der beiden Algorithmen spielen.
+Bei der Bearbeitung unseres Themas gehen wir in die grundlegenden Unterschiede beider Algorithmen ein, u.a. deren:
+- Vorgehensweise
+- Eignung nach Anwendungsfall
+- Priority Queues in Bezug auf die Laufzeit
+
+Zusammenfassung der Themen:
+- Graph (Abstrakte Datenstruktur)
+- MCST-Algorithmen (Prim, Kruskal)
+- Priority Queues
 
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
