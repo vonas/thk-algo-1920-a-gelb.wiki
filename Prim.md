@@ -1,5 +1,15 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmus von Robert C. Prim**</p>
 
+[Jen] Der Algorithmus von Prim stammte vom tschechischen Mathematiker Vojtěch Jarník (22.12.1897 – 22.09.1970).
+Jarník hat diesen Algorithmus im Jahr 1930 entwickelt. Im Jahr 1957 wurde es vom Robert C. Prim
+wiederentdeckt. Er nannte diese Algorithmus nach ihm selbst. 1959 hat Edsger W. Dijkstra es auch entdeckt und
+benannte diese Algorithmus den „DJP Algorithmus“ oder den „Jarnik Algorithmus“.
+
+Um den Algorithmus von Prim auszuführen muss im Baum mit einem beliebigen Knoten als Startpunkt nehmen.
+Man wählt dann von dem Startpunkt genau die Kante mit den geringsten Wert um den mit der neue Knoten im
+Graph zu verbinden. Diese Schema wiederholt man bis alle Knoten verbunden sind. Aber man muss aufpassen, es
+darf kein Zyklus entstehen. [Jen] 
+
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
 - Anhand des Beispiels erläutern wie der Algorithmus funktioniert
 
