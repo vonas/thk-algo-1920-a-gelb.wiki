@@ -1,3 +1,13 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmus von Joseph B. Kruskal**</p>
 
+[Jen] Der Algorithmus von Kruskal stammt vom US-Amerikanischen Statistiker und Mathematiker Joseph Bernard
+Kruskal (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1956 in seinen Bericht „On the shortest
+spanning subtree of a grapg and the traveling salesman problem“ veröffentlicht.
+
+Sein Algorithmus ermöglicht uns einen zusammenhängenden Graphen einfacher darzustellen. In der Graph muss
+man den geringsten Wert markieren. Nachdem man den geringsten Wert markiert hat, markiert man den
+nächsten geringsten Wert. Diesen Schema wiederholen wir bis alle Knoten verbunden sind aber kein Zyklus
+entsteht. [Jen] 
+
+
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
