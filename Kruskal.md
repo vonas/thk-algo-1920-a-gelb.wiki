@@ -1,8 +1,9 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmus von Joseph B. Kruskal zur Berechnung von MCST**</p>
 
 [Jen] Der Algorithmus von Kruskal stammt vom US-Amerikanischen Statistiker und Mathematiker Joseph Bernard
-Kruskal (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1956 in seinen Bericht „On the shortest
-spanning subtree of a grapg and the traveling salesman problem“ veröffentlicht.
+Kruskal Jr. (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1956 in seinen Bericht „On the shortest
+spanning subtree of a graph and the traveling salesman problem“ als Artikel in der Zeitung  "Proceedings of the American Mathematical Society
+Vol. 7" des Vereins der amerikanischer Mathematikern  veröffentlicht.
 
 Sein Algorithmus ermöglicht uns einen zusammenhängenden Graphen einfacher darzustellen. In der Graph muss
 man den geringsten Wert markieren. Nachdem man den geringsten Wert markiert hat, markiert man den
