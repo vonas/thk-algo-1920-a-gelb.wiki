@@ -1,4 +1,4 @@
-<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmus von Joseph B. Kruskal**</p>
+<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmus von Joseph B. Kruskal zur Berechnung von MCST**</p>
 
 [Jen] Der Algorithmus von Kruskal stammt vom US-Amerikanischen Statistiker und Mathematiker Joseph Bernard
 Kruskal (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1956 in seinen Bericht „On the shortest
