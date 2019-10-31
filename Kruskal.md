@@ -5,7 +5,7 @@ Kruskal Jr. (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1
 spanning subtree of a graph and the traveling salesman problem“ als Artikel in der Zeitung  "Proceedings of the American Mathematical Society
 Vol. 7" des Vereins der amerikanischer Mathematikern  veröffentlicht.
 
-Bei seinem Algorithmus werden innerhalb eines Graphen, welcher von zusammenhängenden Kanten und Knoten gebildet sind, mehrere Bäume bzw. einen Wald dargestellt.
+Bei seinem Algorithmus werden innerhalb eines Graphen, welcher von zusammenhängenden Kanten und Knoten gebildet sind, mehrere Bäume bzw. einen Wald dargestellt. D.h. Teilgraphen in einem Gesamtem Graph.
  
 
 Sein Algorithmus ermöglicht uns einen zusammenhängenden Graphen einfacher darzustellen. In der Graph muss
