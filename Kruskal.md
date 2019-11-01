@@ -2,23 +2,25 @@
 
 [Jen]
 Historisch:
- Der Algorithmus von Kruskal stammt vom US-Amerikanischen Statistiker und Mathematiker Joseph Bernard
+Der Algorithmus von Kruskal stammt vom US-Amerikanischen Statistiker und Mathematiker Joseph Bernard
 Kruskal Jr. (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1956 in seinen Bericht „On the shortest
 spanning subtree of a graph and the traveling salesman problem“ als Artikel in der Zeitung  "Proceedings of the American Mathematical Society
 Vol. 7" des Vereins der amerikanischer Mathematikern  veröffentlicht.
 
 Beschreibung, Idee, Ziel:
-Sein Algorithmus erstellt für einen ungerichteten Graph G, welcher von zusammenhängenden Knoten und gewichteten Kanten gebildet ist, einen Wald aus einzelnem Knoten bestehenden Bäumen.  Der gegliederte Greedy-Algorithmus erfüllt seinen Zweck indem er alle Knoten  des Graphen durch die geringsten gewichteten Kanten vebindet ohne Zyklen zu bilden. Dadurch entsteht ein so genannten minimal spannenden Baum. 
+Sein Algorithmus erstellt für einen ungerichteten Graph G, welcher von zusammenhängenden Knoten und gewichteten Kanten gebildet ist, einen Menge Wald aus einzelnem Knoten bestehenden Menge Bäumen. Also disjunkte Bäume.  Der gegliederte Greedy-Algorithmus erfüllt seinen Zweck indem er alle Knoten  des Graphen durch die geringsten gewichteten Kanten vebindet ohne Zyklen zu bilden. Dadurch entsteht ein so genannten minimal spannenden Baum. 
 
 Vorgehensweise:
-Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie zur abstrakter Datenstruktur priority queue hinzugefügt.  
+Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie in einer Wartenschlange eingefügt. 
+
 
 Der Kruskal Algorithmus ist Kanten orientiert
-es wird so weit wiederhlt bis alle Knoten zu einem einzelnen Baum gehören oder keine Knote in der Warteschlenge steht.
+es wird so lange wiederhlot bis alle Knoten zu einem einzelnen Baum gehören oder keine Kante mehr in der Warteschlange steht.
 
  [Jen] 
 
 Quelle:
+"Proceedings of the American Mathematical Society Vol. 7" , No. 1 (Feb., 1956), Seiten. 48-50 
 Algorithmische Graphentheorie 4.Auflage Volker Turau, Christopher Weyer   (2015 Walther De Gruyter GmbH)
 
 
