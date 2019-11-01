@@ -2,18 +2,22 @@
 
 [Jen]
 Historisch:
+
 Der Algorithmus von Kruskal stammt vom US-Amerikanischen Statistiker und Mathematiker Joseph Bernard
 Kruskal Jr. (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1956 in seinen Bericht „On the shortest
 spanning subtree of a graph and the traveling salesman problem“ als Artikel in der Zeitung  "Proceedings of the American Mathematical Society
 Vol. 7" des Vereins der amerikanischer Mathematikern  veröffentlicht.
 
 Beschreibung, Idee, Ziel:
+
 Sein Algorithmus erstellt für einen ungerichteten Graph G, welcher von zusammenhängenden Knoten und gewichteten Kanten gebildet ist, einen Menge Wald aus einzelnem Knoten bestehenden Menge Bäumen. Also disjunkte Bäume.  Der gegliederte Greedy-Algorithmus erfüllt seinen Zweck indem er alle Knoten  des Graphen durch die geringsten gewichteten Kanten vebindet ohne Zyklen zu bilden. Dadurch entsteht ein so genannten minimal spannenden Baum. 
 
 Vorgehensweise:
-Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie in einer Warteschlange eingefügt. Eine Kante ist immer zu zwei Bäume zugewiesen. Der Algorithmus fängt an, die Warteschlange abzuarbeiten in dem er schrittweise eine Kante entfernt und zum Graph eingefügt wird,  dies verenigt zwei Bäume aus dem Graph und verringert die Anzahl der Bäüme im Wald. 
 
-Sobald diese eingefügte Kante zu zwei vershiedene Bäume gehört wird sie verwendet, sonst nicht. Dadurch kann man feststellen, dass kein Zyklus gebildet wird.  
+Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie in einer Warteschlange eingefügt. Eine Kante ist immer zu zwei Bäume zugewiesen. Der Algorithmus fängt an, die Warteschlange abzuarbeiten in dem er schrittweise eine Kante entfernt und zum Graph hinzugefügt wird,  dies verenigt zwei Bäume aus dem Graph und verringert die Anzahl der Bäüme im Wald. 
+
+Sobald diese hinzugefügte Kante zu zwei vershiedene Bäume gehört wird sie verwendet, sonst wird die Kante verworfen. Dadurch kann man feststellen, dass kein Zyklus im Graph gebildet wird. Diese  Iteration läuft so lange die Warteschlange noch Kanten enthält oder die Anzahl der Bäume in Graph gleich 1 ist.
+
 
 
 Der Kruskal Algorithmus ist Kanten orientiert
