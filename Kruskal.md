@@ -11,11 +11,11 @@ Beschreibung, Idee, Ziel:
 Sein Algorithmus erstellt für einen ungerichteten Graph G, welcher von zusammenhängenden Knoten und gewichteten Kanten gebildet ist, einen Menge Wald aus einzelnem Knoten bestehenden Menge Bäumen. Also disjunkte Bäume.  Der gegliederte Greedy-Algorithmus erfüllt seinen Zweck indem er alle Knoten  des Graphen durch die geringsten gewichteten Kanten vebindet ohne Zyklen zu bilden. Dadurch entsteht ein so genannten minimal spannenden Baum. 
 
 Vorgehensweise:
-Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie in einer Wartenschlange eingefügt. 
+Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie in einer Warteschlange eingefügt. Eine Kante ist immer zu zwei Bäume zugewiesen. Der Algorithmus fängt an, die Warteschlange abzuarbeiten in dem er schrittweise eine Kante entfernt und zu einem 
 
 
 Der Kruskal Algorithmus ist Kanten orientiert
-es wird so lange wiederhlot bis alle Knoten zu einem einzelnen Baum gehören oder keine Kante mehr in der Warteschlange steht.
+es wird so lange wiederhlot bis alle Knoten zu einem einzelnen Baum gehören oder keine Kante mehr in der Warteschlange steht. Jeder Baum wird
 
  [Jen] 
 
