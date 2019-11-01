@@ -8,8 +8,7 @@ Kruskal Jr. (29.1.1928 – 19.09.2010). Kruskal hat diesen Algorithmus im Jahr 1
 spanning subtree of a graph and the traveling salesman problem“ als Artikel in der Zeitung  "Proceedings of the American Mathematical Society
 Vol. 7" des Vereins der amerikanischer Mathematikern  veröffentlicht.
 
-Beschreibung, Idee, Ziel:
-
+Beschreibung, Idee, Ziel:  
 Sein Algorithmus erstellt für einen ungerichteten Graph G, welcher von zusammenhängenden Knoten und gewichteten Kanten gebildet ist, einen Menge Wald aus einzelnem Knoten bestehenden Menge Bäumen. Also disjunkte Bäume.  Der gegliederte Greedy-Algorithmus erfüllt seinen Zweck indem er alle Knoten  des Graphen durch die geringsten gewichteten Kanten vebindet ohne Zyklen zu bilden. Dadurch entsteht ein so genannten minimal spannenden Baum. 
 
 Vorgehensweise:
