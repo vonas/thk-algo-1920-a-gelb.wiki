@@ -16,7 +16,7 @@ D.h. es entsteht am Ende des Prozesses  einen MCST.
 
 Quelle:  
 "Proceedings of the American Mathematical Society Vol. 7" , No. 1 (Feb., 1956), Seiten. 48-50 
-Algorithmische Graphentheorie 4.Auflage Volker Turau, Christopher Weyer   (2015 Walther De Gruyter GmbH)
-Algorithmen  - Eine Einführung 4. Auflage (T)
+Algorithmische Graphentheorie 4.Auflage (Volker Turau, Christopher Weyer - 2015 Walther De Gruyter GmbH)
+Algorithmen  - Eine Einführung 4. Auflage (Thomas H. Cormen ,  Charles E. Leiserson, Ronald Rivest, Clifford Stein  - 2013 Oldenbourg Wissenschaftsverlag GmbH)
 
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
