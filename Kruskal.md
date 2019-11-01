@@ -6,6 +6,8 @@ spanning subtree of a graph and the traveling salesman problem“ als Artikel in
 Vol. 7" des Vereins der amerikanischer Mathematikern  veröffentlicht.
 
 Sein Algorithmus erstellt für einen ungerichteten Graph G, welcher von zusammenhängenden Knoten und gewichteten Kanten gebildet ist, einen Wald aus einzelnem Knoten bestehenden Bäumen.  Der gegliederte Greedy-Algorithmus erfüllt seinen Zweck indem er alle Knoten  des Graphen durch die geringsten gewichteten Kanten vebindet ohne Zyklen zu bilden. Dadurch entsteht ein sogenannten minimal spannenden Baum. 
+
+
  
 Sein Algorithmus ermöglicht uns einen zusammenhängenden Graphen einfacher darzustellen. In der Graph muss
 man den geringsten Wert markieren. Nachdem man den geringsten Wert markiert hat, markiert man den
