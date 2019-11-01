@@ -18,5 +18,6 @@ Quelle:
 "Proceedings of the American Mathematical Society Vol. 7" , No. 1 (Feb., 1956), Seiten. 48-50 
 Algorithmische Graphentheorie 4.Auflage (Volker Turau, Christopher Weyer - 2015 Walther De Gruyter GmbH)
 Algorithmen  - Eine Einführung 4. Auflage (Thomas H. Cormen ,  Charles E. Leiserson, Ronald Rivest, Clifford Stein  - 2013 Oldenbourg Wissenschaftsverlag GmbH)
+https://www-m9.ma.tum.de/graph-algorithms/mst-kruskal/index_de.html  -  letzer Besuch: 01.11.2019 18:00
 
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
