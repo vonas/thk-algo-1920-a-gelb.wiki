@@ -14,21 +14,16 @@ Sein Algorithmus erstellt für einen ungerichteten Graph G, welcher von zusammen
 
 Vorgehensweise:
 
-Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie in einer Warteschlange eingefügt. Eine Kante ist immer zu zwei Bäume zugewiesen. Der Algorithmus fängt an, die Warteschlange abzuarbeiten in dem er schrittweise eine Kante entfernt und zum Graph hinzugefügt wird,  dies verenigt zwei Bäume aus dem Graph und verringert die Anzahl der Bäüme im Wald. 
+Nachdem die gewichtete Kanten des Graphen aufsteigend sortiert sind, werden sie in einer Warteschlange eingefügt. Eine Kante ist immer zu zwei Bäume zugewiesen. Der Algorithmus fängt an, die Warteschlange abzuarbeiten in dem er schrittweise eine Kante entfernt und zum Graph hinzugefügt wird,  dies verenigt zwei Bäume aus dem Graph und verringert die Anzahl der Baüme im Wald. 
 
-Sobald diese hinzugefügte Kante zu zwei vershiedene Bäume gehört wird sie verwendet, sonst wird die Kante verworfen. Dadurch kann man feststellen, dass kein Zyklus im Graph gebildet wird. Diese  Iteration läuft so lange die Warteschlange noch Kanten enthält oder die Anzahl der Bäume in Graph gleich 1 ist.
-
-
-
-Der Kruskal Algorithmus ist Kanten orientiert
-es wird so lange wiederhlot bis alle Knoten zu einem einzelnen Baum gehören oder keine Kante mehr in der Warteschlange steht. Jeder Baum wird
+Sobald diese hinzugefügte Kante zu zwei verschiedene Bäume gehört wird sie verwendet, sonst wird die Kante verworfen. Dadurch kann man feststellen, dass kein Zyklus im Graph gebildet wird. Diese Iteration läuft so lange die Warteschlange noch Kanten enthält oder die Anzahl der Bäume im Graph G gleich 1 ist.
+D.h. es entsteht am Ende des Prozesses  einen MCST. 
 
  [Jen] 
 
 Quelle:
 "Proceedings of the American Mathematical Society Vol. 7" , No. 1 (Feb., 1956), Seiten. 48-50 
 Algorithmische Graphentheorie 4.Auflage Volker Turau, Christopher Weyer   (2015 Walther De Gruyter GmbH)
-
 
 
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
