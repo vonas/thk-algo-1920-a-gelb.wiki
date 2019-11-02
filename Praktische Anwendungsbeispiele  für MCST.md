@@ -8,7 +8,7 @@ medizinischen Bereich oder das zusammenfügen von verschiedenen Satellitenbilder
 das Klassifikationsschema so genannte Taxonomie, um eine erleichtete hierarchische Einordnung der erfassten Daten zu verschaffen.
 
 
-Quele:  
+Quelle:  
 https://personal.utdallas.edu/~besp/teaching/mst-applications.pdf (letzter Besuch 01.11.2019)
 An Introduction to Mathematical Taxonomy - von G. Dunn, B. S. Everitt (Dover Publications, Inc  2004 original Published by Cambridge University Press 1982) Seite 73-76
   
