@@ -4,7 +4,8 @@
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
 **[<u>Einleitung</u>](../Einleitung)**  
-&emsp;**∙** **[Grundlagen](../Grundlagen)**  
+&emsp;**∙** **[Grundlagen](../Grundlagen)**
+&emsp;**∙** **[ADT Graph](../ADTGraph)**   
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
 **<span style="color: #777"><u>Algorithmen</u></span>**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
