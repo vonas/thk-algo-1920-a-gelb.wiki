@@ -2,13 +2,10 @@
 
 In der Graphentheorie werden Graphen mit verschiedenen Eigenschaften dargestellt. Es gibt sowohl gerichteter wie ungerichteter Graph, mit vielen und wenigen Kanten, Gitter und Bäume.  
 Dadurch wird es schwierig eine allgemeine Datenstruktur für Graphenalgorithmen zu entwicklen, die alle Knoten verschiedenen Graphen einfach durchlaufen lässt.  
-Auf diesem Grund versucht man die gemeinsame Eigenschaften der verschiedesten Graphen al seine Art Oberklasse zu bilden und so entsteht  den Abstrakter Datentyp (Graph).  
-
-
-Das Ziel ist zu ermöglichen Graphenalgorithmen  effizient aud die Verschiedenen Eigenschften zuzugreifen  
+Auf diesem Grund versucht man die gemeinsame Eigenschaften der verschiedenen Graphen als Abstrakte Klasse zu bilden und so entsteht  den Abstrakter Datentyp (Graph).  
  
 Ein gerichteter oder ungerichteter Graph G=(V,E) kann durch Adjazenzliste oder Adjazenzmatrix dargestellt werden.  
-Ein Graph besteht aus Menge Knoten und Menge Kanten
+
 
 **<span style="color: pink; background-color: #555; padding: 3px; border-radius: 5px">NOTE</span>**
 
