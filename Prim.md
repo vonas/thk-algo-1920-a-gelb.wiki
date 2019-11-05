@@ -78,3 +78,24 @@ darf kein Zyklus entstehen. [Jen]
 </table>
 
 <br />
+
+
+![priml1](priml1.png)
+
+
+![priml2](priml2.png)
+
+
+![priml3](priml3.png)
+
+
+![priml4](priml4.png)
+
+
+![priml5](priml5.png)
+
+
+![priml6](priml6.png)
+
+
+![priml7](priml7.png)
