@@ -3,10 +3,10 @@
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**  
 * Was ist ein "minimal aufspannender Baum"?
 
-Minimum cost spanning, auch genannt Spannbaum, kommt aus der Graphentheorie. Ein
-Graph was durch die Knoten eine Kante verbunden ist.
-Graphen mit Kantengewichtete lassen sich durch die Summe eines spannenden Baum definieren.
-Minimum Cost Spanning wird für direkte Anwendung beim Entwurf von Netzwerken gebraucht. MCST lässt sich mit
+Unsere Projekt kommt aus der Graphentheorie, dass Minimum cost spanning, auch genannt Spannbaum.
+Es ist ein Graph was sich durch die Knoten mit einer jeweilige Kante verbindet.
+Graphen mit Kantengewichtete lassen sich durch die Summe eines spannenden Baum beschreibt.
+Minimum Cost Spanning wird für direkte Anwendung beim Entwurf von Netzwerken und/oder Schienenplänen gebraucht. MCST lässt sich mit
 Kruskal und/oder Prim bestimmen.
 
 
