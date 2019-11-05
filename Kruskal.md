@@ -24,3 +24,17 @@ Algorithmen  - Eine Einführung 4. Auflage (Thomas H. Cormen ,  Charles E. Leise
 https://www-m9.ma.tum.de/graph-algorithms/mst-kruskal/index_de.html  -  letzer Besuch: 01.11.2019 18:00
 
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
+
+![kruskal1](kruskal1.png)
+
+![kruskal2](kruskal2.png)
+
+![kruskal3](kruskal3.png)
+
+![kruskal4](kruskal4.png)
+
+![kruskal5](kruskal5.png)
+
+![kruskal6](kruskal6.png)
+
+![kruskal7](kruskal7.png)
