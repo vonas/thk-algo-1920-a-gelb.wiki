@@ -10,11 +10,10 @@ Im Mittelalter hatte ein König verschiedene Handelsrouten, diese Handelsroute w
 Es reichte ihm von jeden Dorf zu den andere zu gelangen.
 
 Seine Beratern sollen sich jetzt überlegen, welche Handelsrouten am Schnellsten waren und keine Zeitaufwand sind. Die Beratern setzen sich nun zusammen und überlegen sich jetzt, welche Routen die schnellste ist. 
-Nun kommt unsere Graphentheorie an Spiel: Die Städte sehen wir jetzt als Knoten an und die Handelsrouten als Kanten. Jede Kante hat ein Gewicht zugeordnet, diese Gewicht bedeutet bei unseren Beispiel wie lange diese Strecke dauert. 
+Nun kommt unsere Graphentheorie an Spiel: Die Handelsrouten sehen wir als Kanten an und die Städte die Knoten. Jede Kante hat ein Gewicht zugeordnet, diese Gewicht bedeutet bei unseren Beispiel wie lange diese Strecke dauert. 
 Diese Graph wird dann zu einen Teilgraph der zusammenhängend ist (man soll ja immer noch alle Städte besuchen können) mit den geringsten Zeitaufwand.
 
-
-_
+![beispielAlle](beispielAlle.png)
 
 Quelle:
 https://personal.utdallas.edu/~besp/teaching/mst-applications.pdf (letzter Besuch 01.11.2019)
