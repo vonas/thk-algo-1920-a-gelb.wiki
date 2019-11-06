@@ -90,13 +90,15 @@ Jetzt gehen wir ein Gewicht höher und markieren alle dreien von den Startpunkt 
 
 <img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/priml4.png" style="width:490px;" alt="priml4"/>
 
-Wir kucken jetzt, welche Gewicht am niedrigsten ist. Der Knoten C hat zwei niedrige Gewichte, einmal die Eins und einmal die Vier. Wir markieren die Eins aber nicht die Vier, da die Vier dafür sorgen würde das wir ein Zyklus begehen.
+Wir kucken jetzt, welche Gewicht am niedrigsten ist. Der Knoten C hat zwei niedrige Gewichte, einmal die Eins und einmal die Vier. 
+Wir markieren die Eins aber nicht die Vier, da die Vier dafür sorgen würde das wir ein Zyklus begehen.
 
 <img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/priml5.png" style="width:490px;" alt="priml5"/>
 
 Wir Markieren, von den schon erreichteten Knoten, den nächsten niedrigen Wert. Das wäre hier der Knoten F zu G.
 
 <img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/priml6.png" style="width:490px;" alt="priml6"/>
+<img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/priml7.png" style="width:490px;" alt="priml7"/>
 
 Nun markieren wir die letzten Knoten F zu G.
 
