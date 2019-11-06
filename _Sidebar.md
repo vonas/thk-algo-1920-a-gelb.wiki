@@ -6,6 +6,7 @@
 **[<u>Einleitung</u>](../Einleitung)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
 &emsp;**∙** **[ADT Graph](../ADTGraph)**  
+&emsp;**∙** **[Priority Queue](../PriorityQueue)**  
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
 **<span style="color: #777"><u>Algorithmen</u></span>**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
