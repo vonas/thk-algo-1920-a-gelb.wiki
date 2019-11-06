@@ -80,22 +80,26 @@ darf kein Zyklus entstehen.
 <br />
 
 
-![priml1](priml1.png)
+![priml2](priml2.png) 
 
-
-![priml2](priml2.png)
-
+Das hier ist unser Graph. Um den Algorithmus von Prim benutzen zu können, müssen wir von irgendein Knoten als Startpunkt benutzen. Der Startpunkt ist hier zum Beispiel der Knoten A. Wir kucken nun wo der niedrigsten Gewicht ist. Der niedrigsten ist von Knoten A zu B mit den Wert 2.
 
 ![priml3](priml3.png)
 
+Jetzt gehen wir ein Gewicht höher und markieren alle dreien von den Startpunkt A.
 
 ![priml4](priml4.png)
 
+Wir kucken jetzt, welche Gewicht am niedrigsten ist. Der Knoten C hat zwei niedrige Gewichte, einmal die Eins und einmal die Vier. Wir markieren die Eins aber nicht die Vier, da die Vier dafür sorgen würde das wir ein Zyklus begehen.
 
 ![priml5](priml5.png)
 
+Wir Markieren, von den schon erreichteten Knoten, den nächsten niedrigen Wert. Das wäre hier der Knoten F zu G.
 
 ![priml6](priml6.png)
 
+Nun markieren wir die letzten Knoten F zu G.
 
 ![priml7](priml7.png)
+
+Fertig sind wir. Das ist der Teilgraph wenn wir den Algorithmus von Prim benutzen würden.
