@@ -39,12 +39,17 @@ Wir sind aber noch nicht fertig. Wir müssen jetzt ein Gewicht höher gehen. Jet
 
 ![kruskal4](kruskal4.png)
 
-Jetzt müssen wir den Gewicht 4 markieren. Aber Vorsicht, F zu G darf man Markieren aber nicht den Gewicht von den Knoten A und B. Der Grund ist: es darf kein Zyklus ergeben.
+
 
 ![kruskal5](kruskal5.png)
 
-
+Jetzt müssen wir den Gewicht 4 markieren. Aber Vorsicht, F zu G darf man Markieren aber nicht den Gewicht von den Knoten A und B. Der Grund ist: es darf kein Zyklus ergeben.
 
 ![kruskal6](kruskal6.png)
 
+Wir gehen jetzt noch ein Wert höher, den Wert Fünf. Wir markieren die Knoten D zu G und G zu E. Den Knoten D zu A können wir nicht markieren, da es sonst ein Zyklus ergibt.
+Mehr können wir nicht markieren, da wir alle markiert haben ohne ein Zyklus zu kriegen. 
+
 ![kruskal7](kruskal7.png)
+
+Hier ist unser Teilgraph. Das sind alle Knoten die wir für diesen Algorithmus gefunden haben.
