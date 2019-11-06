@@ -25,7 +25,7 @@ https://www-m9.ma.tum.de/graph-algorithms/mst-kruskal/index_de.html  -  letzer B
 
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
 
-![kruskal1](kruskal1.png = 200x200)
+<img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/kruskal1.png" style="width:500px;" alt="kruskal1"/>
 
 Das hier ist unser Graph. Um den Algorithmus von Kruskal anzuwenden müssen wir von den niedrigsten Gewicht anfangen. Also hier ist es zum Beispiel der Gewicht 2. Dieser Gewicht kommt von Knoten C und ist verbunden mit der Knoten D.
 
