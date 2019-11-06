@@ -27,13 +27,23 @@ https://www-m9.ma.tum.de/graph-algorithms/mst-kruskal/index_de.html  -  letzer B
 
 ![kruskal1](kruskal1.png)
 
+Das hier ist unser Graph. Um den Algorithmus von Kruskal anzuwenden müssen wir von den niedrigsten Gewicht anfangen. Also hier ist es zum Beispiel der Gewicht 2. Dieser Gewicht kommt von Knoten C und ist verbunden mit der Knoten D.
+
 ![kruskal2](kruskal2.png)
+
+Wir markieren nun alle zweien. Die nächste zwei geht von Knoten G zu H. Jetzt haben wir alle zweien Markiert.
 
 ![kruskal3](kruskal3.png)
 
+Wir sind aber noch nicht fertig. Wir müssen jetzt ein Gewicht höher gehen. Jetzt Markieren wir alle Gewichte die den Wert 3 besitzen.
+
 ![kruskal4](kruskal4.png)
 
+Jetzt müssen wir den Gewicht 4 markieren. Aber Vorsicht, F zu G darf man Markieren aber nicht den Gewicht von den Knoten A und B. Der Grund ist: es darf kein Zyklus ergeben.
+
 ![kruskal5](kruskal5.png)
+
+
 
 ![kruskal6](kruskal6.png)
 
