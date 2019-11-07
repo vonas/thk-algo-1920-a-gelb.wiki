@@ -7,7 +7,7 @@
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
 **<span style="color: #777"><u>Abstrakte Datentypen (ADTs)</u></span>**  
-&emsp;**∙** **[ADT Graph](../ADTGraph)**  
+&emsp;**∙** **[Graph](../Graph)**  
 &emsp;**∙** **[Priority Queue](../PriorityQueue)**  
 **<span style="color: #777"><u>Algorithmen</u></span>**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
