@@ -11,6 +11,8 @@ Bei der Bearbeitung unseres Themas vergleichen wir die Algorithmen anhand ihrer:
 - Eignung je nach Anwendungsfall
 - Laufzeit bei Verwendung von Priority Queues
 
+Hierbei relevante Abstrakte Datentypen (ADTs) sind neben dem Graphen selbst: Union Find bei Kruskal und Priority Queue bei Prim.
+
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
 <td style="border: none; padding: 0">
