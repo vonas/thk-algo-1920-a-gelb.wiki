@@ -7,22 +7,40 @@ Unser Thema <b>Minimale Spannbäume</b> (mittels Kruskal und Prim) ist Teil der 
 
 Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.
 
-![spanning-tree](spanning-tree.png)
-
-Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (MST) ermitteln. Also ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
-
-![minimal-spanning-tree](minimal-spanning-tree.png)
-
-Minimale Spannbäume finden praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen.
-
-<br />
-
-<table style="margin: 0 auto; border: none; font-family: serif"
+<table style="border: none; font-family: serif"
 <tr>
 <td style="border: none; text-align: center">
 <div style="max-width: 100ex">
-<img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 1**: Beispiel eines Netzwerks minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (damals 48).<br />(Prim, 1957, S. 2)</div>
+<img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/spanning-tree.png"></img>
+<div style="padding: 0 5em; text-align: center">**Abb. 1**:  Spannbaum in einem Graphen</div>
+</div>
+</td>
+</tr>
+</table>
+
+Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (MST) ermitteln. Also ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
+
+<table style="border: none; font-family: serif"
+<tr>
+<td style="border: none; text-align: center">
+<div style="max-width: 100ex">
+<img style="padding: 1em" alt="Abb. 2" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/minimal-spanning-tree.png"></img>
+<div style="padding: 0 5em; text-align: center">**Abb. 2**: Minimaler Spannbaum in einem Graphen</div>
+</div>
+</td>
+</tr>
+</table>
+
+Minimale Spannbäume finden praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen:
+
+<br />
+
+<table style="border: none; font-family: serif"
+<tr>
+<td style="border: none; text-align: center">
+<div style="max-width: 100ex">
+<img style="padding: 1em" alt="Abb. 3" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
+<div style="padding: 0 5em; text-align: center">**Abb. 3**: Beispiel eines Netzwerks minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (damals 48).<br />(Prim, 1957, S. 2)</div>
 </div>
 </td>
 </tr>
