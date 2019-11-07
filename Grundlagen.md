@@ -2,9 +2,10 @@
 
 Unser Thema <b>Minimale Spannbäume</b> (mittels Kruskal und Prim) ist Teil der Graphentheorie.
 
-Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.
-
+<p>
+Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.<br>
 Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (MST) bestimmen. Also ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
+</p>
 
 <table style="border: none; font-family: serif"
 <tr>
