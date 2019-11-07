@@ -15,11 +15,7 @@ Um den Algorithmus nutzbringend  bzw. vorteilhat zu implementieren, wäre dann s
 
 Die Prims Effizienz im bezug zur Laufzeit hängt auch von der implemntierte Datenstruktur ab.
 
-|  Datenstruktur  |  gesamte Laufzeit  | 
-| --------|---------|
-| Adjazenzmatrix | O[abs(V)^2]  |
-| Tuesday | chicken |
-| Tuesday | chicken |
+
 
 
 Quelle:
