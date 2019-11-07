@@ -1,19 +1,12 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Einleitung**</p>
 
-Bei diesem Thema geht es darum einen sogenannten minimal aufspannenden Baum auf Grundlage eines gegebenen Graphen zu erzeugen. Dabei liegt der Fokus auf den Entdeckungen und Entwicklungen der Mathematiker Robert C. Prim und Joseph B. Kruskal. 
+Wir behandeln die Algorithmen Prim und Kruskal, die möglichst kostengünstig einen minimalen Spannbaum  (Minimal-Cost-Spanning-Tree, kurz MCST) eines Graphen ermitteln.
 
-**<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**  
-* Weitere Ausführungen über das Thema und die Aufgabenstellung
-
-<br />
-
----
-
-Wir behandeln die beiden Algorithmen Prim und Kruskal, die möglichst kostengünstig einen minimalen Spannbaum  (Minimal-Cost-Spanning-Tree, kurz MCST) eines Graphen ermitteln.
+Ein minimaler Spannbaum eines Graphen ist ein Teilgraph, der alle Knoten möglichst kostengünstig miteinander verbindet. 
 
 Grundvorraussetzung für die Durchführbarkeit beider Algorithmen ist ein ungerichteter, zusammenhängender Ausgangsgraph mit gewichteten Kanten.
 
-Bei der Bearbeitung unseres Themas vergleichen wir beide Algorithmen anhand ihrer:
+Bei der Bearbeitung unseres Themas vergleichen wir die Algorithmen anhand ihrer:
 - Vorgehensweise
 - Eignung je nach Anwendungsfall
 - Laufzeit bei Verwendung von Priority Queues
