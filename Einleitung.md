@@ -1,8 +1,8 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Einleitung**</p>
 
-Wir behandeln die Algorithmen Prim und Kruskal, die möglichst kostengünstig einen minimalen Spannbaum  (Minimal-Cost-Spanning-Tree, kurz MCST) eines Graphen ermitteln.
+Wir behandeln die Algorithmen Prim und Kruskal, die einen minimalen Spannbaum (Minimal-Cost-Spanning-Tree, kurz MCST) eines Graphen ermitteln.
 
-Ein minimaler Spannbaum eines Graphen ist ein Teilgraph, der alle Knoten möglichst kostengünstig miteinander verbindet. 
+Ein minimaler Spannbaum eines Graphen ist ein Teilgraph, der alle Knoten möglichst kostengünstig miteinander verbindet. Er findet vor allem Anwendung in der Konstruktion von Netzwerken.
 
 Grundvorraussetzung für die Durchführbarkeit beider Algorithmen ist ein ungerichteter, zusammenhängender Ausgangsgraph mit gewichteten Kanten.
 
