@@ -4,6 +4,8 @@ Unser Thema <b>Minimale Spannbäume</b> (mittels Kruskal und Prim) ist Teil der 
 
 Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.
 
+Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (MST) bestimmen. Also ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
+
 <table style="border: none; font-family: serif"
 <tr>
 <td style="border: none; text-align: center">
@@ -12,13 +14,6 @@ Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenh
 <div style="padding: 0 5em; text-align: center">**Abb. 1**:  Spannbaum in einem Graphen</div>
 </div>
 </td>
-</tr>
-</table>
-
-Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (MST) bestimmen. Also ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
-
-<table style="border: none; font-family: serif"
-<tr>
 <td style="border: none; text-align: center">
 <div style="max-width: 100ex">
 <img style="padding: 1em" alt="Abb. 2" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/minimal-spanning-tree.png"></img>
@@ -27,12 +22,6 @@ Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (
 </td>
 </tr>
 </table>
-
-Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind Kruskal und Prim.
-
-Bei beiden Algorithmen handelt sich um Greedy Algorithmen.
-
-
 
 Minimale Spannbäume finden praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen:
 
