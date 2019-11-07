@@ -9,7 +9,7 @@ Grundvorraussetzung für die Durchführbarkeit beider Algorithmen ist ein ungeri
 Bei der Bearbeitung unseres Themas vergleichen wir die Algorithmen anhand ihrer:
 - Vorgehensweise
 - Eignung je nach Anwendungsfall
-- Laufzeit bei Verwendung von Priority Queues
+- Laufzeit
 
 Hierbei relevante Abstrakte Datentypen (ADTs) sind neben dem Graphen selbst: Union Find bei Kruskal und Priority Queue bei Prim.
 
