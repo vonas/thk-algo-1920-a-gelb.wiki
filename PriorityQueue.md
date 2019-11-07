@@ -9,4 +9,10 @@ Im Prims Algorithmus ist die priority queue als least-first-out definiert d.h. d
 muss man sich entscheiden für ein Element zu entfernen und z.B. könnte das erste kleinste eingefügte Element  entfernt werden.  
 
 Priority queues können auch als heap implementiert werden. Dafür kann die heap-Eigenschaften so definiert werden, dass die kleinsten Knoten parent werden also die Kinder haben größeren Werten.  
-root--> 2, left--> 5, right--> 8
+root--> 2, left--> 5, right--> 8  
+
+Um den Algorithmus vorteilhaft bzw. vorteilhat zu implementieren, wäre dann sinnvoll, wenn die "kleinsten" Kante klugerweise einfacher gefunden werden könnten. 
+
+
+Quelle:
+https://cs.slu.edu/~holdener/fall2018/csci3100/slides/csci3100_day24.pdf   letzter Besuch: 05.11.2019
