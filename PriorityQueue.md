@@ -13,7 +13,8 @@ root--> 2, left--> 5, right--> 8
 
 Um den Algorithmus nutzbringend  bzw. vorteilhat zu implementieren, wäre dann sinnvoll, wenn die "kleinsten" Kante klugerweise einfacher gefunden und zum  Baum hinzugefügt werden könnten und mithilfe der priority queue kann man diese performance erschaffen.
 
-Die Prims Effizienz im bezug zur Laufzeit hängt auch von der implemntierte Datenstruktur ab.
+Die Prims Effizienz im bezug zur Laufzeit hängt auch von der implemntierte Datenstruktur ab.  
+<img src="https://images.slideplayer.com/20/5954251/slides/slide_44.jpg" style="width:700px;" alt="LaufzeitPrim"/>
 
 
 
