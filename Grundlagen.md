@@ -3,6 +3,12 @@
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**  
 * Was ist ein "minimal aufspannender Baum"?
 
+Unser Thema das <b>Ermitteln minimaler Spannbäume</b> (mittels Kruskal und Prim) ist Teil der Graphentheorie.
+
+Ein Spammbaum in einem Graphen verbindet alle Knoten des Graphen.
+
+![spanning-tree](spanning-tree.png)
+
 Unsere Projekt kommt aus der Graphentheorie, dass Minimum cost spanning, auch genannt Spannbaum.
 Es ist ein Graph was sich durch die Knoten mit einer jeweilige Kante verbindet.
 Graphen mit Kantengewichtete lassen sich durch die Summe eines spannenden Baum beschreibt.
