@@ -11,7 +11,14 @@ muss man sich entscheiden für ein Element zu entfernen und z.B. könnte das ers
 Priority queues können auch als heap implementiert werden. Dafür kann die heap-Eigenschaften so definiert werden, dass die kleinsten Knoten parent werden also die Kinder haben größeren Werten.  
 root--> 2, left--> 5, right--> 8  
 
-Um den Algorithmus vorteilhaft bzw. vorteilhat zu implementieren, wäre dann sinnvoll, wenn die "kleinsten" Kante klugerweise einfacher gefunden werden könnten. 
+Um den Algorithmus nutzbringend  bzw. vorteilhat zu implementieren, wäre dann sinnvoll, wenn die "kleinsten" Kante klugerweise einfacher gefunden und zum  Baum hinzugefügt werden könnten und mithilfe der priority queue kann man diese performance erschaffen.
+
+Die Prims Effizientz im bezug zur Laufzeit hängt auch von der Implemntierte Datenstruktur ab.
+
+|  Datenstruktur  |  gesamte Laufzeit  | 
+| --------|---------|
+| Monday  | pasta   |
+| Tuesday | chicken |
 
 
 Quelle:
