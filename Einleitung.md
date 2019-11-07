@@ -11,17 +11,12 @@ Bei diesem Thema geht es darum einen sogenannten minimal aufspannenden Baum auf 
 
 Wir behandeln die beiden Algorithmen Prim und Kruskal, die möglichst kostengünstig einen minimalen Spannbaum  (Minimal-Cost-Spanning-Tree, kurz MCST) eines Graphen ermitteln.
 
-Grundvorraussetzung für die Durchführbarkeit beider Algorithmen ist ein ungerichteter, zusammenhängender Ausgangsgraph mit Gewichtung.
+Grundvorraussetzung für die Durchführbarkeit beider Algorithmen ist ein ungerichteter, zusammenhängender Ausgangsgraph mit gewichteten Kanten.
 
 Bei der Bearbeitung unseres Themas vergleichen wir beide Algorithmen anhand ihrer:
 - Vorgehensweise
 - Eignung je nach Anwendungsfall
 - Laufzeit bei Verwendung von Priority Queues
-
-Zusammenfassung der Themen:
-- Graph (Abstrakte Datenstruktur)
-- MCST-Algorithmen (Prim, Kruskal)
-- Priority Queues
 
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
