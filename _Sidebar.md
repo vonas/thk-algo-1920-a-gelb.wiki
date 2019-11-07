@@ -8,7 +8,7 @@
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
 **<span style="color: #777"><u>Abstrakte Datentypen (ADTs)</u></span>**  
 &emsp;**∙** **[Graph](../Graph)**  
-&emsp;**∙** **[Priority Queue](../PriorityQueue)**  
+&emsp;**∙** **[Priority Queue](../Priority Queue)**  
 **<span style="color: #777"><u>Algorithmen</u></span>**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
 &emsp;**∙** **[Joseph B. Kruskal](../Kruskal)**  
