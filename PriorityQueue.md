@@ -13,11 +13,11 @@ root--> 2, left--> 5, right--> 8
 
 Um den Algorithmus nutzbringend  bzw. vorteilhat zu implementieren, wäre dann sinnvoll, wenn die "kleinsten" Kante klugerweise einfacher gefunden und zum  Baum hinzugefügt werden könnten und mithilfe der priority queue kann man diese performance erschaffen.
 
-Die Prims Effizientz im bezug zur Laufzeit hängt auch von der Implemntierte Datenstruktur ab.
+Die Prims Effizienz im bezug zur Laufzeit hängt auch von der implemntierte Datenstruktur ab.
 
 |  Datenstruktur  |  gesamte Laufzeit  | 
 | --------|---------|
-| Monday  | pasta   |
+| Adjazenzmatrix | O[abs(V)^2]  |
 | Tuesday | chicken |
 | Tuesday | chicken |
 
