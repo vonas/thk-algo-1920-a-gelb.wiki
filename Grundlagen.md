@@ -3,7 +3,7 @@
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**  
 * Was ist ein "minimal aufspannender Baum"?
 
-Unser Thema das <b>Ermitteln minimaler Spannbäume</b> (mittels Kruskal und Prim) ist Teil der Graphentheorie.
+Unser Thema <b>Minimale Spannbäume</b> (mittels Kruskal und Prim) ist Teil der Graphentheorie.
 
 Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer möglichst geringen Anzahl von Kanten verbindet.
 
