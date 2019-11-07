@@ -18,8 +18,22 @@ Um den Algorithmus nutzbringend  bzw. vorteilhat zu implementieren, wäre dann s
  
 
 ##### Algorithmus von Prim mit Prioritätswarteschlange 
-<img src="https://i.stack.imgur.com/qmpMt.png" style="width:500px;" alt="PseudoWithPQ"/>
+<img src="https://i.stack.imgur.com/qmpMt.png" style="width:500px;" alt="PseudoWithPQ"/>  
 
+
+<div>
+    Zeilen 1-5: Alle keys von den  Knoten-Attibut werden auf unendlich gesetzt außer das key von root-Attribut, dieses wird auf 0 gesetzt, damit der zuerst verarbeitet wird.
+Der Vater jedes Knoten wird auf Nil gesetzt und  die Prioritätswarteschlange wird initialisiert mit allen Knoten enthalten.  
+
+Vor jede Iteration der while-Schleife Zeilen 6-11 gilt:
+1. A = {(v, v*π)  :  v ∈ V - {r} -Q}.
+2. Die Knoten, die bereits in MST sidnd, gehören zu V -Q.
+3. Für alle Knoten  v ∈ Q,  v*π != Nill , gilt v.key < oo und v.key ist Element einer leichten Kante (v, v*π), die v einem bereits gehörender MST-Knoten verbindet.
+
+Zeile 7: Ein Knoten aus Menge Q wird entfernt .
+Zeile 8-11: Die for-Schleife aktualisiert für alle Knoten v die Atributte key und  π. Sie sind mit u benachbart aber gehören dem Baum nicht.
+
+ </div>
 
 Quelle:
 https://cs.slu.edu/~holdener/fall2018/csci3100/slides/csci3100_day24.pdf   letzter Besuch: 05.11.2019  
