@@ -16,8 +16,11 @@ Um den Algorithmus nutzbringend  bzw. vorteilhat zu implementieren, wäre dann s
 Die Prims Effizienz im bezug zur Laufzeit hängt auch von der implemntierte Datenstruktur ab.  
 <img src="https://images.slideplayer.com/20/5954251/slides/slide_44.jpg" style="width:700px;" alt="LaufzeitPrim"/>
 
+<img src="https://i.stack.imgur.com/qmpMt.png" style="width:500px;" alt="PseudoWithPQ"/>
+
 
 
 
 Quelle:
 https://cs.slu.edu/~holdener/fall2018/csci3100/slides/csci3100_day24.pdf   letzter Besuch: 05.11.2019
+"Priority queues with update and finding minimum spanning trees", Information Processing Letters, 4 Johnson, Donald B. (December 1975),  (3): Seite: 53–57
