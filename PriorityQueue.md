@@ -9,7 +9,8 @@ Im Prims Algorithmus ist die priority queue als least-first-out definiert d.h. d
 muss man sich entscheiden für ein Element zu entfernen und z.B. könnte das erste kleinste eingefügte Element  entfernt werden.  
 
 Priority queues können auch als heap implementiert werden. Dafür kann die heap-Eigenschaften so definiert werden, dass die kleinsten Knoten parent werden also die Kinder haben größeren Werten.  
-root--> 2, left--> 5, right--> 8  
+<img src="https://image.slidesharecdn.com/heapspriorityqueues-110321052255-phpapp01/95/heaps-priority-queues-50-728.jpg?cb=1300685007"
+ style="width:500px;" alt="LaufzeitPrim"/> 
 
 Um den Algorithmus nutzbringend  bzw. vorteilhat zu implementieren, wäre dann sinnvoll, wenn die "kleinsten" Kante klugerweise einfacher gefunden und zum  Baum hinzugefügt werden könnten und mithilfe der priority queue kann man diese performance erschaffen.  
 ##### Die Prims Effizienz im bezug zur Laufzeit hängt auch von der implemntierte Datenstruktur ab.  
