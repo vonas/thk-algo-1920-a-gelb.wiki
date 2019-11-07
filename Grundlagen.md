@@ -5,7 +5,7 @@
 
 Unser Thema <b>Minimale Spannbäume</b> (mittels Kruskal und Prim) ist Teil der Graphentheorie.
 
-Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer möglichst geringen Anzahl von Kanten verbindet.
+Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.
 
 ![spanning-tree](spanning-tree.png)
 
@@ -13,12 +13,7 @@ Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (
 
 ![minimal-spanning-tree](minimal-spanning-tree.png)
 
-Unsere Projekt kommt aus der Graphentheorie, dass Minimum cost spanning, auch genannt Spannbaum.
-Es ist ein Graph was sich durch die Knoten mit einer jeweilige Kante verbindet.
-Graphen mit Kantengewichtete lassen sich durch die Summe eines spannenden Baum beschreibt.
-Minimum Cost Spanning wird für direkte Anwendung beim Entwurf von Netzwerken und/oder Schienenplänen gebraucht. MCST lässt sich mit
-Kruskal und/oder Prim bestimmen.
-
+Minimale Spannbäume finden praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen.
 
 <br />
 
