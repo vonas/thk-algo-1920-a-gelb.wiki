@@ -19,6 +19,7 @@ Die Prims Effizientz im bezug zur Laufzeit hängt auch von der Implemntierte Dat
 | --------|---------|
 | Monday  | pasta   |
 | Tuesday | chicken |
+| Tuesday | chicken |
 
 
 Quelle:
