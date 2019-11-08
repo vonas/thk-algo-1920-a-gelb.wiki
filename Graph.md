@@ -2,6 +2,7 @@
 
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
 * Bilder zur Veranschaulichung einfügen
+* Grad, Pfad, Baum, Sub-Graph, Spannbaum erläutern
 
 Ein Graph ist ein abstrakter Datentyp in der Graphentheorie, der aus einer endlichen Menge von **Knoten** und **Kanten** (Verbindungen zweier Knoten) besteht.
 
