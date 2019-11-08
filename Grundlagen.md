@@ -48,7 +48,7 @@ Jedoch berechnen Sie wegen dieser Vorgehensweise jeweils ein lokales Optimum, di
 <br />
 
 <p style=" font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Anwendungsfälle**</p>
-Minimale Spannbäume finden praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen.
+Minimale Spannbäume finden u.a. praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen.
 <table style="border: none; font-family: serif"
 <tr>
 <td style="border: none; text-align: center">
