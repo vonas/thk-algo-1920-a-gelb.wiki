@@ -4,7 +4,7 @@ Unser Thema **Minimale Spannbäume** ist Teil der Graphentheorie.
 
 <p>
 Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.<br>
-Wenn ein Graph darüber hinaus ***kantengewichtet*** ist, lässt sich ein **minimaler Spannbaum** (MST) bestimmen. Ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
+Wenn ein Graph darüber hinaus ***kantengewichtet*** ist, lässt sich ein **minimaler Spannbaum** (MST) bestimmen. Dabei handelt es sich um einen Spannbaum mit möglichst geringer Summe der Kantengewichte.
 </p>
 
 <table style="border: none; font-family: serif"
