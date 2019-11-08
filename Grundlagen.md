@@ -30,13 +30,13 @@ Wenn ein Graph darüber hinaus ***kantengewichtet*** ist, lässt sich ein **mini
 Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
 
 <p>
-Kruskal arbeitet **kantenbasiert**. Es durchläuft die Kanten in der Reihenfolge aufsteigender Kantengewichte und wählt jede Kante, die mit allen zuvor gewählten Kanten keinen Kreis schließt.<br>
+Kruskal arbeitet ***kantenbasiert***. Es durchläuft die Kanten in der Reihenfolge aufsteigender Kantengewichte und wählt jede Kante, die mit allen zuvor gewählten Kanten keinen Kreis schließt.<br>
 Um zu ermitteln ob eine Kante einen Kreis schließt, wird intern eine Union Find Datenstruktur verwendet.
 </p>
 
 
 <p>
-Prim hingegen arbeitet **knotenbasiert**. Zuerst wird für den zu erzeugenden minimalen Spammbaum **T** ein Wurzelknoten bestimmt, der der Startpunkt des Algorithmus ist.<br>
+Prim hingegen arbeitet ***knotenbasiert***. Zuerst wird für den zu erzeugenden minimalen Spammbaum **T** ein Wurzelknoten bestimmt, der der Startpunkt des Algorithmus ist.<br>
 Bei jedem Schritt wird die günstigste der in **T** vorhandenen Knoten ausgehenden Kanten ausgewählt, die einen Knoten verbindet der noch nicht in **T** enthalten ist.<br>
 Das wird wiederholt bis **T** alle Knoten enthält.
 </p>
