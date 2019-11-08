@@ -1,4 +1,4 @@
-<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Abstrakter Datentyp Graph**</p>
+<p style="text-align: left; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Graph (ADT)**</p>
 
 In der Graphentheorie werden Graphen mit verschiedenen Eigenschaften dargestellt. Es gibt sowohl gerichteter wie ungerichteter Graph, mit vielen und wenigen Kanten, Gitter und Bäume.  
 Dadurch wird es schwierig eine allgemeine Datenstruktur für Graphenalgorithmen zu entwicklen, die alle Knoten verschiedenen Graphen einfach durchlaufen lässt.  
