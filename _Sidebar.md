@@ -5,7 +5,7 @@
 
 **[<u>Einleitung</u>](../Einleitung)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
-&emsp;**∙** **[Praktische Relevanz & Beispiele](../Beispiele)**  
+&emsp;**∙** **[Praktische Relevanz & Beispiele](../Praktische Relevanz & Beispiele)**  
 **<span style="color: #777"><u>Abstrakte Datentypen (ADTs)</u></span>**  
 &emsp;**∙** **[Graph](../Graph)**  
 &emsp;**∙** **[Priority Queue](../Priority Queue)**  
