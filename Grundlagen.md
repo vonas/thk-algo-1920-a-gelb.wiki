@@ -41,7 +41,7 @@ Bei jedem Schritt wird die günstigste der in **T** vorhandenen Knoten ausgehend
 Das wird wiederholt bis **T** alle Knoten enthält.
 </p>
 
-Bei beiden Algorithmen handelt sich um Greedy Algorithmen.<br>
+Bei beiden Algorithmen handelt es sich um Greedy Algorithmen.<br>
 Greedy Algorithmen zeichnen sich dadurch aus, dass sie anstatt jede Möglichkeit einzeln zu testen, die zum Zeitpunkt der Wahl beste Entscheidung treffen.<br>
 Dadurch schaffen sie es bei komplexen Problemen eine Lösung zum Problem in endlicher Zeit zu liefern.<br>
 Jedoch berechnen Sie wegen dieser Vorgehensweise jeweils ein lokales Optimum, die nicht die global beste Lösung sein muss.
