@@ -1,10 +1,10 @@
-<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Grundlagen**</p>
+<p style="font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Minimale Spannbäume**</p>
 
 Unser Thema <b>Minimale Spannbäume</b> (mittels Kruskal und Prim) ist Teil der Graphentheorie.
 
 <p>
 Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.<br>
-Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (MST) bestimmen. Also ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
+Bei Graphen mit Kantengewichtung lässt sich außerdem ein **minimaler Spannbaum** (MST) bestimmen. Also ein Spannbaum mit möglichst geringer Summe der Kantengewichte.
 </p>
 
 <table style="border: none; font-family: serif"
@@ -24,10 +24,30 @@ Bei Graphen mit Kantengewichtung lässt sich außerdem ein minimaler Spannbaum (
 </tr>
 </table>
 
-Minimale Spannbäume finden praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen:
+<br>
+<p style=" font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmen**</p>
+
+Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
+
+<p>
+Kruskal arbeitet **kantenbasiert**. Es durchläuft die Kanten in der Reihenfolge aufsteigender Kantengewichte und wählt jede Kante, die mit allen zuvor gewählten Kanten keinen Kreis schließt.<br>
+Um zu ermitteln ob eine Kante einen Kreis schließt, wird intern eine Union Find Datenstruktur verwendet.
+</p>
+
+
+<p>
+Prim hingegen arbeitet **knotenbasiert**. Zuerst wird für den zu erzeugenden minimalen Spammbaum **T** ein Wurzelknoten bestimmt, der der Startpunkt des Algorithmus ist.<br>
+Bei jedem Schritt wird die günstigste der in **T** vorhandenen Knoten ausgehenden Kanten ausgewählt, die einen Knoten verbindet der noch nicht in **T** enthalten ist.<br>
+Das wird wiederholt bis **T** alle Knoten enthält.
+</p>
+
+Bei beiden Algorithmen handelt sich um Greedy Algorithmen.<br>
+die sich dadurch auszeichnen, dass sie schrittweise den Folgezustand auswählen, der zum Zeitpunkt der Wahl den größten Gewinn bzw. das beste Ergebnis (berechnet durch eine Bewertungsfunktion) verspricht.
 
 <br />
 
+<p style=" font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Anwendungsfälle**</p>
+Minimale Spannbäume finden praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen:
 <table style="border: none; font-family: serif"
 <tr>
 <td style="border: none; text-align: center">
