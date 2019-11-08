@@ -18,3 +18,16 @@ Diese Graph wird dann zu einen Teilgraph der zusammenhängend ist (man soll ja i
 Quelle:
 https://personal.utdallas.edu/~besp/teaching/mst-applications.pdf (letzter Besuch 01.11.2019)
 An Introduction to Mathematical Taxonomy - von G. Dunn, B. S. Everitt (Dover Publications, Inc 2004 original Published by Cambridge University Press 1982) Seite 73-76
+
+<br>
+<table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
+<tr>
+<td style="border: none; padding: 0">
+[
+<div style="font-size: 80%; padding: 0.25em">
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Graph&nbsp;
+</div>
+](../Graph)
+</td>
+</tr>
+</table>
