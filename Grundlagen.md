@@ -1,6 +1,6 @@
 <p style="font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Minimale Spannbäume**</p>
 
-Unser Thema <b>Minimale Spannbäume</b> (mittels Kruskal und Prim) ist Teil der Graphentheorie.
+Unser Thema **Minimale Spannbäume** ist Teil der Graphentheorie.
 
 <p>
 Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.<br>
