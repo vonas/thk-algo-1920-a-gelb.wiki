@@ -1,5 +1,8 @@
 <p style="text-align: left; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Graph (ADT)**</p>
 
+**<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
+* Bilder zur Veranschaulichung einfügen
+
 Ein Graph ist ein abstrakter Datentyp in der Graphentheorie, der aus einer endlichen Menge von **Knoten** und **Kanten** (Verbindungen zweier Knoten) besteht.
 
 Graphen verfügen über verschiedene Eigenschaften und werden u.a. unterteilt in *gerichtet/ungerichtet*, *ungewichtet/gewichtet*, *zussamenhängend/nicht-zusammenhängend* und *zyklisch/azyklisch*.
@@ -10,9 +13,13 @@ Bei einem *zusammenhängenden Graphen* sind alle Knoten verbunden, es gibt also 
 Ein *azyklischer Graph* besitzt keine Zykel (Kreise).
 
 Durch diese Verschiedenheiten wird es schwierig eine allgemeine Datenstruktur für Graphen zu entwicklen, die alle Knoten verschiedenen Graphen einfach durchlaufen lässt.  
-Auf diesem Grund versucht man die gemeinsame Eigenschaften der verschiedenen Graphen als Abstrakte Klasse zu bilden und so entsteht  den Abstrakter Datentyp (Graph).  
+Auf diesem Grund versucht man die gemeinsame Eigenschaften der verschiedenen Graphen als Abstrakte Klasse zu bilden und so entsteht  den Abstrakter Datentyp (Graph). 
+
  
-Ein gerichteter oder ungerichteter Graph G=(V,E) kann durch Adjazenzliste oder Adjazenzmatrix dargestellt werden.  
+Ein Graph lässt sich durch eine Adjazenzliste oder Adjazenzmatrix darstellen.
+
+Bei einer Adjazenzliste gibt es für jeden Knoten eine Liste mit ausgehenden Kanten.<br>
+Die Adjazenzmatrix besitzt für jeden Knoten eine Zeile und eine Spalte. Besteht eine Verbindung zu einem Knoten wird in der jeweiligen Stelle eine 1 eingetragen oder das Gewicht bei gewichteten Graphen.
 
 
 **<span style="color: pink; background-color: #555; padding: 3px; border-radius: 5px">NOTE</span>**
