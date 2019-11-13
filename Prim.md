@@ -1,3 +1,11 @@
+<p>
+Prim hingegen arbeitet ***knotenbasiert***. Zuerst wird für den zu erzeugenden minimalen Spammbaum **T** ein Wurzelknoten bestimmt, welcher der Startpunkt des Algorithmus ist.<br>
+Bei jedem Schritt wird die günstigste der in **T** vorhandenen Knoten ausgehenden Kanten ausgewählt, die einen Knoten verbindet der noch nicht in **T** enthalten ist.<br>
+Das wird wiederholt bis **T** alle Knoten enthält.
+</p>
+
+---
+
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmus von Robert C. Prim**</p>
 
 Der Algorithmus von Prim stammte vom tschechischen Mathematiker Vojtěch Jarník (22.12.1897 – 22.09.1970).
