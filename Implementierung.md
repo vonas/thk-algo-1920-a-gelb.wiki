@@ -1,1 +1,1 @@
-<Beschreibung und Erläuterung der Implementierung>
+Beschreibung und Erläuterung der Implementierung
