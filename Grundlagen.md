@@ -1,4 +1,4 @@
-<p style="font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Minimale Spannbäume**</p>
+<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Minmal spannende Bäume**</p>
 
 Unser Thema **Minimale Spannbäume** ist Teil der Graphentheorie.
 
