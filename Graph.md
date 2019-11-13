@@ -1,4 +1,4 @@
-<p style="text-align: left; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Graph (ADT)**</p>
+<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Graph (Abstrakter Datentyp)**</p>
 
 **<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
 * Bilder zur Veranschaulichung einfügen
