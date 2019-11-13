@@ -41,12 +41,6 @@ In den meisten Fällen kann man davon ausgehen dass es für einen gewichteten, u
 
 Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
 
-<p>
-Prim hingegen arbeitet ***knotenbasiert***. Zuerst wird für den zu erzeugenden minimalen Spammbaum **T** ein Wurzelknoten bestimmt, welcher der Startpunkt des Algorithmus ist.<br>
-Bei jedem Schritt wird die günstigste der in **T** vorhandenen Knoten ausgehenden Kanten ausgewählt, die einen Knoten verbindet der noch nicht in **T** enthalten ist.<br>
-Das wird wiederholt bis **T** alle Knoten enthält.
-</p>
-
 Bei beiden Algorithmen handelt es sich um Greedy Algorithmen.<br>
 Greedy Algorithmen zeichnen sich dadurch aus, dass sie anstatt jede Möglichkeit einzeln zu testen, die zum Zeitpunkt der Wahl beste Entscheidung treffen.<br>
 Dadurch schaffen sie es bei komplexen Problemen eine Lösung in endlicher Zeit zu liefern.<br>
