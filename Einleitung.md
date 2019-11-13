@@ -7,7 +7,7 @@ Unser Team hat sich im Rahmen des Praktikums mit der Bestimmung sogenannter "min
 Dieses Problem ist bereits seit einigen Jahrhunderten bekannt, vor allem aber nimmt es im Rahmen der Globalisierung immer mehr Bedeutung an, da eine effiziente Nutzung von Ressourcen im Zeitalter des Reisens, Transports und erhöhtem Grad der Kommunikation unabdingbar ist.
 
 Im Konkreten gehen wir auf die Entdeckungen und Entwicklungen der beiden Mathematiker Robert C. Prim und Joseph Kruskal ein, welche zu ihrer Zeit zwei recht intuitive Herangehensweisen an das Problem ausgeführt und veröffentlicht haben. Wir stellen ihre Algorithmen gegenüber, vergleichen ihre Stärken und Schwächen und gehen darauf ein in welchen Fällen welcher Algorithmus in der Anwendung besser geeignet ist. Im Weiteren betrachten wir sie in Form von einfachem Pseudocode, vergleichen ihre Laufzeit und implementieren eine Anwendung welche sie interaktiv und verständlich visualisiert.
-In der Anwendung könnt Ihr direkt einen Graphen erstellen, diese abspeichern, Beispiele laden, die Algorithmen Schritt für Schritt durchführen und anhand von Farben, einer Legende und Beschreibungstexten genaustens nachvollziehen wie jeder Algorithmus operiert.
+In der Anwendung könnt Ihr direkt einen Graphen erstellen, bearbeiten, diese abspeichern, Beispiele laden, die Algorithmen Schritt für Schritt durchführen und anhand von Farben, einer Legende und Beschreibungstexten genaustens nachvollziehen wie jeder Algorithmus operiert.
 
 Da beide Nutzen von bestimmten Datenstrukturen machen, Prim von einer Priority Queue (Prioritätsschlange) und Kruskal von einer Union-Find-Datenstruktur, werden wir diese ebenfalls genauer erläutern und erklären inwiefern sie für die Umsetzung relevant sind.
 
