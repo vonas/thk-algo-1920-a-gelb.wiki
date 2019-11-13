@@ -8,4 +8,6 @@ Jedoch berechnen Sie wegen dieser Vorgehensweise jeweils nur ein lokales Optimum
 
 ---
 
+<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Praktische Relevanz & Beispiele**</p>
+
 Kurze Beschreibung der Gemeinsamkeiten der Algorithmen
