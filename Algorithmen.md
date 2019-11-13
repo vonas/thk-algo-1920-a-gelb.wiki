@@ -1,0 +1,11 @@
+Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
+
+Bei beiden Algorithmen handelt es sich um Greedy Algorithmen.<br>
+Greedy Algorithmen zeichnen sich dadurch aus, dass sie anstatt jede Möglichkeit einzeln zu testen, die zum Zeitpunkt der Wahl beste Entscheidung treffen.<br>
+Dadurch schaffen sie es bei komplexen Problemen eine Lösung in endlicher Zeit zu liefern.<br>
+Jedoch berechnen Sie wegen dieser Vorgehensweise jeweils nur ein lokales Optimum, welches nicht unbedingt die global beste Lösung sein muss.
+<br />
+
+---
+
+Kurze Beschreibung der Gemeinsamkeiten der Algorithmen
