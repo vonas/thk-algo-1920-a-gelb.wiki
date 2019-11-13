@@ -4,5 +4,5 @@
 &ensp;<span style="border-left: 1px solid #bbb"></span>&ensp;
 [Zum Inhaltsverzeichnis](../Inhalt)
 </p>
-<p style="text-align: right">*Gummersbach, den 19.10.2019*</p>
+<p style="text-align: right">*Gummersbach, den 13.11.2019*</p>
 </div>
