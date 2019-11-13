@@ -19,9 +19,14 @@ Kurze Beschreibung der Gemeinsamkeiten der Algorithmen
 <td style="border: none; padding: 0">
 [
 <div style="font-size: 80%; padding: 0.25em">
-<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Algorithmen&nbsp;
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Algorithmus von Robert C. Prim&nbsp;
 </div>
 ](../Prim)
+[
+<div style="font-size: 80%; padding: 0.25em">
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Algorithmus von Robert C. Prim&nbsp;
+</div>
+](../Kruskal)
 </td>
 </tr>
 </table>
