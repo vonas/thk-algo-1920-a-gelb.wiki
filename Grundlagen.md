@@ -1,11 +1,14 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Minmal spannende Bäume**</p>
 
-Unser Thema **Minimale Spannbäume** ist Teil der Graphentheorie.
+Nein, unser Thema handelt nicht davon einem Baum beim wachsen zuzusehen, was übrigens wirklich nur minimal spannend wäre, sondern dabei einen Graphen (aus der Graphentheorie/Mathematik) so umzuformen dass nurmehr ein Baum übrig bleibt der zwar immer noch alle Knoten enthält, aber nur die Kanten beinhaltet welche in der Summe das kleinste zu erreichende Gewicht bilden.
 
 <p>
-Ein Spammbaum in einem Graphen ist ein Teilgraph der alle Knoten eines zusammenhängenden, ungerichteten Graphen mit einer minimalen Anzahl von Kanten verbindet.<br>
-Wenn ein Graph darüber hinaus ***kantengewichtet*** ist, lässt sich ein **minimaler Spannbaum** (MST) bestimmen.<br>
-Dabei handelt es sich um einen Spannbaum mit möglichst geringer Summe der Kantengewichte.
+Ein "Spannbaum" eines ungerichteten Graphen ist ein Baum welcher alle anfänglich vorhandenen Knoten enthält. Wichtig hierbei ist, dass der resultierende Graph ein _Baum_ ist, das heißt es darf keine Zyklen/Schleifen geben bzw. zwei Knoten dürfen nicht auf mehr als einem Weg miteinander verbunden sein. Desweiteren gilt diese Definition nur für ungerichtete Graphen, wobei Knoten immer in beide Richtungen passierbar sind.<br />
+Darüber hinaus lässt sich bei einem Graphen dessen Kanten _gewichtet_ sind ein minimaler Spannbaum (englisch: minimum spanning tree, MST) bestimmen. Dabei greift immer noch obige Definition, allerdings ist, wie bereits in der Einleitung und in obigem Abschnitt beschrieben, die Summe aller Gewicht des Spannbaums _minimal_.<br />
+</p>
+
+<p>
+In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beiden Definitionen veranschaulichen sollen. Die blauen Kreise sind hierbei die Knoten welche eine Zahl zur Identifizierung enthalten und die grünen Linien die Kanten die jeweils zwei Knoten verbinden. Die Zahl an einer Kante stellt hierbei das Gewicht der jeweiligen Kante dar:
 </p>
 
 <table style="border: none; font-family: serif"
@@ -26,7 +29,7 @@ Dabei handelt es sich um einen Spannbaum mit möglichst geringer Summe der Kante
 </table>
 
 <br>
-<p style=" font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmen**</p>
+<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmen**</p>
 
 Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
 
