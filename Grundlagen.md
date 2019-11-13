@@ -1,6 +1,6 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Minmal spannende Bäume**</p>
 
-Nein, unser Thema handelt nicht davon einem Baum beim wachsen zuzusehen, was übrigens wirklich nur minimal spannend wäre, sondern dabei einen Graphen (aus der Graphentheorie/Mathematik) so umzuformen dass nurmehr ein Baum übrig bleibt der zwar immer noch alle Knoten enthält, aber nur die Kanten beinhaltet welche in der Summe das kleinste zu erreichende Gewicht bilden.
+Nein, unser Thema handelt nicht davon einem Baum beim wachsen zuzusehen, was übrigens wirklich nur minimal spannend wäre, sondern dabei einen Graphen (aus der Graphentheorie/Mathematik) so umzuformen dass nurmehr ein Baum übrig bleibt der zwar immer noch alle Knoten enthält, aber nur die Kanten beinhaltet welche in der Summe das kleinste zu erreichende Gewicht bilden. (Cormen, T. H., Leiserson, C. E., Rivest, R. & Stein, C., 2013, Algorithmen, S. 635)
 
 <p>
 Ein "Spannbaum" eines ungerichteten Graphen ist ein Baum welcher alle anfänglich vorhandenen Knoten enthält. Wichtig hierbei ist, dass der resultierende Graph ein _Baum_ ist, das heißt es darf keine Zyklen/Schleifen geben bzw. zwei Knoten dürfen nicht auf mehr als einem Weg miteinander verbunden sein. Desweiteren gilt diese Definition nur für ungerichtete Graphen, wobei Knoten immer in beide Richtungen passierbar sind.<br />
