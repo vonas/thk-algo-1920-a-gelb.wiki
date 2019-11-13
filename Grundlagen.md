@@ -11,7 +11,7 @@ Darüber hinaus lässt sich bei einem Graphen dessen Kanten _gewichtet_ sind ein
 In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beiden Definitionen veranschaulichen sollen. Die blauen Kreise sind hierbei die Knoten welche eine Zahl zur Identifizierung enthalten und die Linien die Kanten die jeweils zwei Knoten verbinden. Die Zahl an einer Kante stellt hierbei das Gewicht der jeweiligen Kante dar. Grüne Kanten sind Teil des Spannbaums, Graue sind außen vorgelassen:
 </p>
 
-<table style="border: none; font-family: serif"
+<table style="margin: 0 auto; border: none; font-family: serif">
 <tr>
 <td style="border: none; text-align: center">
 <div style="max-width: 100ex">
@@ -61,12 +61,13 @@ Jedoch berechnen Sie wegen dieser Vorgehensweise jeweils nur ein lokales Optimum
 
 <p style=" font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Anwendungsfälle**</p>
 Minimale Spannbäume finden u.a. praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen.
-<table style="border: none; font-family: serif"
+
+<table style="margin: 0 auto; border: none; font-family: serif">
 <tr>
 <td style="border: none; text-align: center">
 <div style="max-width: 100ex">
-<img style="padding: 1em" alt="Abb. 3" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 3**: Beispiel eines Netzwerks minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (damals 48).<br />(Prim, 1957, S. 2)</div>
+<img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
+<div style="padding: 0 5em; text-align: center">**Abb. 1**: Beispiel eines Netzwerks minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (damals 48).<br />(Prim, 1957, S. 2)</div>
 </div>
 </td>
 </tr>
