@@ -13,6 +13,8 @@ Da beide Nutzen von bestimmten Datenstrukturen machen, Prim von einer Priority Q
 
 Wir wünschen euch viel Spaß beim weiteren Lesen dieser Dokumentation und viel Erfolg bei der Bearbeitung der nachfolgenden Aufgabe im Live Coding!
 
+<br />
+
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
 <td style="border: none; padding: 0">
