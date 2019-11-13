@@ -6,7 +6,7 @@
 **[<u>Einleitung</u>](../Einleitung)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Praktische Relevanz & Beispiele)**  
-**<span style="color: #777"><u>Algorithmen</u></span>**  
+**[<u>Algorithmen</u>](../Algorithmen)**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
 &emsp;**∙** **[Joseph B. Kruskal](../Kruskal)**  
 **<span style="color: #777"><u>Abstrakte Datentypen (ADTs)</u></span>**  
