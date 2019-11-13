@@ -1,9 +1,6 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Praktische Relevanz & Beispiele**</p>
 
-Die Anwendung Minimalen Spannbäume findet man z.B. zum Entwurf von Netzwerken wie Computer-, Transport-, Telekominaktions-,
-Gas-, Stromnetzwerke, Wasserverteilungssysteme.
-Außerdem sie können auch für das Optmieren von Schaltkreisen in Computerchips, Platinen etc. benutzt werden.
-Unter anderes unterstüzt MCSTs: die Ähnlichkeit von Datenbestände im Clusteranlyse zu finden, die Bildsegmentierung für Bildregistrierung in
+In der Anwendung werden minimale Spannbäume u.a. für den Entwurf von Computer-, Transport-, Telekommunikations-, Gas-, Stromnetzwerken und Wasserverteilungssysteme eingesetzt. Außerdem können sie auch für das Optimieren von Schaltkreisen in Computerchips, Platinen etc. benutzt werden. Unter anderem unterstützen MSTs die Ähnlichkeit von Datenbestände im Clusteranlyse zu finden, die Bildsegmentierung für Bildregistrierung in
 medizinischen Bereich oder das zusammenfügen von verschiedenen Satellitenbilder in Landkarten,
 das Klassifikationsschema so genannte Taxonomie, um eine erleichtete hierarchische Einordnung der erfassten Daten zu verschaffen.
 
