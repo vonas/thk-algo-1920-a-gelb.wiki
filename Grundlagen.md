@@ -4,7 +4,7 @@ Nein, unser Thema handelt nicht davon einem Baum beim wachsen zuzusehen, was üb
 
 <p>
 Ein "Spannbaum" eines ungerichteten Graphen ist ein Baum welcher alle anfänglich vorhandenen Knoten enthält. Wichtig hierbei ist, dass der resultierende Graph ein _Baum_ ist, das heißt es darf keine Zyklen/Schleifen geben bzw. zwei Knoten dürfen nicht auf mehr als einem Weg miteinander verbunden sein. Desweiteren gilt diese Definition nur für ungerichtete Graphen, wobei Knoten immer in beide Richtungen passierbar sind.<br />
-Darüber hinaus lässt sich bei einem Graphen dessen Kanten _gewichtet_ sind ein minimaler Spannbaum (englisch: minimum spanning tree, MST) bestimmen. Dabei greift immer noch obige Definition, allerdings ist, wie bereits in der Einleitung und in obigem Abschnitt beschrieben, die Summe aller Gewicht des Spannbaums _minimal_.<br />
+Darüber hinaus lässt sich bei einem Graphen dessen Kanten _gewichtet_ sind ein minimaler Spannbaum (englisch: minimum spanning tree, MST) bestimmen. Dabei greift immer noch obige Definition, allerdings ist, wie bereits in der Einleitung und in vorangehendem Abschnitt beschrieben, die Summe aller Gewicht des Spannbaums _minimal_.<br />
 </p>
 
 <p>
@@ -28,7 +28,7 @@ In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beide
 </tr>
 </table>
 
-<br>
+<br />
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmen**</p>
 
 Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
