@@ -1,6 +1,6 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Einleitung**</p>
 
-Willkommen auf der Wiki-Seite des Themas "MCST - Minimum-Cost-Spanning-Trees"!
+Willkommen auf der Wiki-Seite des Themas "MCST - Minimum-Cost Spanning Trees"!
 
 Unser Team hat sich im Rahmen des Praktikums mit der Bestimmung sogenannter "minimal spannender Bäume" auseinandergesetzt. Dabei geht es darum eine Verbindung zwischen allen Knotenpunkten eines Graphen zu finden, welche die Kosten insgesamt minimal hält. Mit Kosten sind dabei die Summe aller Gewichte der jeweils verwendeten Verbindungen gemeint. Zu einer ausführlicheren und konkreteren Erklärung mit Beispielen kommen wir im späteren Teil dieser Dokumentation.
 
