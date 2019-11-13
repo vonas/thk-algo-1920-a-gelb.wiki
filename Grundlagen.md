@@ -8,7 +8,7 @@ Darüber hinaus lässt sich bei einem Graphen dessen Kanten _gewichtet_ sind ein
 </p>
 
 <p>
-In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beiden Definitionen veranschaulichen sollen. Die blauen Kreise sind hierbei die Knoten welche eine Zahl zur Identifizierung enthalten und die grünen Linien die Kanten die jeweils zwei Knoten verbinden. Die Zahl an einer Kante stellt hierbei das Gewicht der jeweiligen Kante dar:
+In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beiden Definitionen veranschaulichen sollen. Die blauen Kreise sind hierbei die Knoten welche eine Zahl zur Identifizierung enthalten und die Linien die Kanten die jeweils zwei Knoten verbinden. Die Zahl an einer Kante stellt hierbei das Gewicht der jeweiligen Kante dar. Grüne Kanten gehören zum Spannbaum, graue sind außen vorgelassen:
 </p>
 
 <table style="border: none; font-family: serif"
