@@ -43,7 +43,7 @@ Minimale Spannbäume finden u.a. praktische Anwendung beim Entwurf von Netzwerke
 <div style="font-size: 80%; padding: 0.25em">
 <span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Graph&nbsp;
 </div>
-](../Graph)
+](../Algorithmen)
 </td>
 </tr>
 </table>
