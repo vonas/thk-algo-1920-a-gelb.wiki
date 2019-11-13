@@ -35,23 +35,6 @@ Wenn man die beiden Abbildungen genau betrachtet fällt einem vielleicht auf das
 <p>
 In den meisten Fällen kann man davon ausgehen dass es für einen gewichteten, ungerichteten Graphen auch nur einen bestimmten Spannbaum gibt welcher die Bedingungen erfüllt, allerdings kann es auch sein dass es mehrere Möglichkeiten gibt und man sich zwischen mehreren Lösungen entscheiden kann. Nehmen wir zum Beispiel den Graphen aus **<span style="font-family: serif">Abb. 2</span>**: Wenn die Kante mit dem Gewicht `17`, welche die Knoten `1` und `2` verbindet, zu einer Kante mit Gewicht `15` würde, dann gäbe es zwei Möglichkeiten den Knoten `1` mit dem Teilgraphen mit den Knoten `0`, `3` und `2` zu verbinden. Einmal wie es oben gezeigt ist, und einmal über die eben geänderte Kante.
 </p>
-
-<br />
-
-<p style=" font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Anwendungsfälle**</p>
-Minimale Spannbäume finden u.a. praktische Anwendung beim Entwurf von Netzwerken und Schienenplänen.
-
-<table style="margin: 0 auto; border: none; font-family: serif">
-<tr>
-<td style="border: none; text-align: center">
-<div style="max-width: 100ex">
-<img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/prim/map.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 1**: Beispiel eines Netzwerks minimaler Länge anhand der Verbindung von Terminals zwischen allen Landeshauptstädten von Amerika (damals 48).<br />(Prim, 1957, S. 2)</div>
-</div>
-</td>
-</tr>
-</table>
-
 <br />
 
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
