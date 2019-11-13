@@ -29,6 +29,12 @@ In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beide
 </table>
 
 <br />
+<p>
+Wenn man die beiden Abbildungen genau betrachtet fällt einem vielleicht auf dass es eine Abhängigkeit zwischen der Anzahl der Knoten und der Anzahl der Kanten gibt. Um nämlich `n` Knoten miteinander zu verbinden braucht man genau `n-1` Kanten.<br />
+In den meisten Fällen kann man davon ausgehen dass es für einen gewichteten, ungerichteten Graphen auch nur einen bestimmten Spannbaum gibt welcher die Bedingungen erfüllt, allerdings kann es auch sein dass es mehrere Möglichkeiten gibt und man sich zwischen mehreren Lösungen entscheiden kann. Nehmen wir zum Beispiel den Graphen aus **<span style="font-family: serif">Abb. 2</span>**: Wenn die Kante mit dem Gewicht `17`, welche die Knoten `1` und `2` verbindet, zu einer Kante mit Gewicht `15` würde, dann gäbe es zwei Möglichkeiten den Knoten `1` mit dem Teilgraphen mit den Knoten `0`, `3` und `2` zu verbinden. Einmal wie es oben gezeigt ist, und einmal über die eben geänderte Kante.
+</p>
+
+<br />
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmen**</p>
 
 Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
