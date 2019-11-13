@@ -14,7 +14,7 @@ Kurze Beschreibung der Gemeinsamkeiten der Algorithmen
 
 <br />
 
-<table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
+<table style="margin: 0 auto 8px auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
 <td style="border: none; padding: 0">
 [
@@ -22,9 +22,16 @@ Kurze Beschreibung der Gemeinsamkeiten der Algorithmen
 <span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Algorithmus von Robert C. Prim&nbsp;
 </div>
 ](../Prim)
+</td>
+</tr>
+</table>
+
+<table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
+<tr>
+<td style="border: none; padding: 0">
 [
 <div style="font-size: 80%; padding: 0.25em">
-<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Algorithmus von Robert C. Prim&nbsp;
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Algorithmus von Joseph Kruskal&nbsp;
 </div>
 ](../Kruskal)
 </td>
