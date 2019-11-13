@@ -1,10 +1,9 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Minmal spannende Bäume**</p>
 
-Nein, unser Thema handelt nicht davon einem Baum beim wachsen zuzusehen, was übrigens wirklich nur minimal spannend wäre, sondern dabei einen Graphen (aus der Graphentheorie/Mathematik) so umzuformen dass nurmehr ein Baum übrig bleibt der zwar immer noch alle Knoten enthält, aber nur die Kanten beinhaltet welche in der Summe das kleinste zu erreichende Gewicht bilden <span style="font-family: serif">(Cormen, T. H., Leiserson, C. E., Rivest, R. & Stein, C., 2013, Algorithmen, S. 635)</span>.
+Nein, unser Thema handelt nicht davon einem Baum beim wachsen zuzusehen, was übrigens wirklich nur minimal spannend wäre, sondern dabei einen Graphen (aus der Graphentheorie/Mathematik) so umzuformen dass nurmehr ein Baum übrig bleibt der zwar immer noch alle Knoten enthält, aber nur die Kanten beinhaltet welche in der Summe das kleinste zu erreichende Gewicht bilden <span style="font-family: serif">(Cormen, T. H., Leiserson, C. E., Rivest, R. & Stein, C., 2013, Algorithmen – Eine Einführung, S. 635)</span>.
 
 <p>
-Ein "Spannbaum" eines ungerichteten Graphen ist ein Baum welcher alle anfänglich vorhandenen Knoten enthält. Wichtig hierbei ist, dass der resultierende Graph ein _Baum_ ist, das heißt es darf keine Zyklen/Schleifen geben bzw. zwei Knoten dürfen nicht auf mehr als einem Weg miteinander verbunden sein. Desweiteren gilt diese Definition nur für ungerichtete Graphen, wobei Knoten immer in beide Richtungen passierbar sind.<br />
-Darüber hinaus lässt sich bei einem Graphen dessen Kanten _gewichtet_ sind ein minimaler Spannbaum (englisch: minimum spanning tree, MST) bestimmen. Dabei greift immer noch obige Definition, allerdings ist, wie bereits in der Einleitung und in vorangehendem Abschnitt beschrieben, die Summe aller Gewicht des Spannbaums _minimal_.<br />
+Ein "Spannbaum" eines ungerichteten Graphen ist ein Baum welcher alle anfänglich vorhandenen Knoten enthält. Wichtig hierbei ist, dass der resultierende Graph ein _Baum_ ist, das heißt es darf keine Zyklen/Schleifen geben bzw. zwei Knoten dürfen nicht auf mehr als einem Weg miteinander verbunden sein. Desweiteren gilt diese Definition nur für ungerichtete Graphen, wobei Knoten immer in beide Richtungen passierbar sind. Darüber hinaus lässt sich bei einem Graphen dessen Kanten _gewichtet_ sind ein minimaler Spannbaum (englisch: minimum spanning tree, MST) bestimmen. Dabei greift immer noch obige Definition, allerdings ist, wie bereits in der Einleitung und in vorangehendem Abschnitt beschrieben, die Summe aller Gewicht des Spannbaums _minimal_ <span style="font-family: serif">(Cormen, T. H., 2013, Algorithmen – Eine Einführung, S. 635)</span>.<br />
 </p>
 
 <p>
@@ -30,7 +29,7 @@ In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beide
 
 <br />
 <p>
-Wenn man die beiden Abbildungen genau betrachtet fällt einem vielleicht auf dass es eine Abhängigkeit zwischen der Anzahl der Knoten und der Anzahl der Kanten gibt. Um nämlich `n` Knoten miteinander zu verbinden braucht man genau `n-1` Kanten.
+Wenn man die beiden Abbildungen genau betrachtet fällt einem vielleicht auf dass es eine Abhängigkeit zwischen der Anzahl der Knoten und der Anzahl der Kanten gibt. Um nämlich `n` Knoten miteinander zu verbinden braucht man genau `n-1` Kanten <span style="font-family: serif">(Cormen, T. H., 2013, Algorithmen – Eine Einführung, S. 635)</span>.
 </p>
 <p>
 In den meisten Fällen kann man davon ausgehen dass es für einen gewichteten, ungerichteten Graphen auch nur einen bestimmten Spannbaum gibt welcher die Bedingungen erfüllt, allerdings kann es auch sein dass es mehrere Möglichkeiten gibt und man sich zwischen mehreren Lösungen entscheiden kann. Nehmen wir zum Beispiel den Graphen aus **<span style="font-family: serif">Abb. 2</span>**: Wenn die Kante mit dem Gewicht `17`, welche die Knoten `1` und `2` verbindet, zu einer Kante mit Gewicht `15` würde, dann gäbe es zwei Möglichkeiten den Knoten `1` mit dem Teilgraphen mit den Knoten `0`, `3` und `2` zu verbinden. Einmal wie es oben gezeigt ist, und einmal über die eben geänderte Kante.
