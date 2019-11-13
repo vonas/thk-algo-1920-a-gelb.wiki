@@ -16,13 +16,13 @@ In den beiden nachfolgenden Abbildungen seht Ihr zwei Beispiele welche die beide
 <td style="border: none; text-align: center">
 <div style="max-width: 100ex">
 <img style="padding: 1em" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/spanning-tree.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 1**:  Spannbaum in einem Graphen</div>
+<div style="padding: 0 5em; text-align: center">**Abb. 1**:  Ein Spannbaum eines Graphen</div>
 </div>
 </td>
 <td style="border: none; text-align: center">
 <div style="max-width: 100ex">
 <img style="padding: 1em" alt="Abb. 2" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/minimal-spanning-tree.png"></img>
-<div style="padding: 0 5em; text-align: center">**Abb. 2**: Minimaler Spannbaum in einem Graphen</div>
+<div style="padding: 0 5em; text-align: center">**Abb. 2**: Minimaler Spannbaum eines Graphen</div>
 </div>
 </td>
 </tr>
