@@ -8,7 +8,7 @@
 <br />
 <p style="font-family: serif; text-align: center">— *Weitere Literatur* —</p>
 
-* x
+* <div style="line-height: 1.5; font-family: 'Times New Roman', Times, serif;">Cormen, T. H., Leiserson, C. E., Rivest, R. & Stein, C., (2013). Algorithmen – Eine Einführung. München: Oldenbourg Wissenschaftsverlag GmbH.</div>
 
 <br />
 
