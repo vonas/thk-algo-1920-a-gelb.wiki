@@ -98,7 +98,6 @@ Wir markieren die Eins aber nicht die Vier, da die Vier dafür sorgen würde das
 Wir Markieren, von den schon erreichteten Knoten, den nächsten niedrigen Wert. Das wäre hier der Knoten F zu G.
 
 <img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/priml6.png" style="width:490px;" alt="priml6"/>
-<img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/priml7.png" style="width:490px;" alt="priml7"/>
 
 Nun markieren wir die letzten Knoten F zu G.
 
