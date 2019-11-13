@@ -11,3 +11,17 @@ Jedoch berechnen Sie wegen dieser Vorgehensweise jeweils nur ein lokales Optimum
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmen**</p>
 
 Kurze Beschreibung der Gemeinsamkeiten der Algorithmen
+
+<br />
+
+<table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
+<tr>
+<td style="border: none; padding: 0">
+[
+<div style="font-size: 80%; padding: 0.25em">
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Algorithmen&nbsp;
+</div>
+](../Prim)
+</td>
+</tr>
+</table>
