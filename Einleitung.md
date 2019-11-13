@@ -11,7 +11,7 @@ In der Anwendung könnt Ihr direkt einen Graphen erstellen, diese abspeichern, B
 
 Da beide Nutzen von bestimmten Datenstrukturen machen, Prim von einer Priority Queue (Prioritätsschlange) und Kruskal von einer Union-Find-Datenstruktur, werden wir diese ebenfalls genauer erläutern und erklären inwiefern sie für die Umsetzung relevant sind.
 
-Wir wünschen euch viel Erfolg bei der nachfolgenden Aufgabe im Live Coding und viel Spaß beim weiteren Lesen dieser Dokumentation!
+Wir wünschen euch viel Spaß beim weiteren Lesen dieser Dokumentation und viel Erfolg bei der Bearbeitung der nachfolgenden Aufgabe im Live Coding!
 
 <table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
 <tr>
