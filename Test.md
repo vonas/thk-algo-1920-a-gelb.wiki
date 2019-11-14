@@ -1,17 +1,17 @@
 <table style="color: white; border-color: black;border-collapse: collapse;border-style:hidden;margin: 0 auto 0 auto; background: #111111; overflow:auto;width:auto;padding:.2em .6em;">
   <tr>
-    <td colspan="2" style="text-align: center">
+    <td colspan="2" style="text-align: center; border: none">
       <pre style="margin: 0; line-height: 100%; background: transparent"><span style="color: #fb660a; font-weight: bold">class</span> <span style="color: white;">Edge:</span> <span style="color: #ffffff">Comparable&lt;Edge&gt;</span>
 </pre>
     </td>
   </tr>
   <tr>
-    <td>
+    <td style="border: none">
       <pre style="margin: 0; line-height: 100%; background: transparent">
         <span style="color: #fb660a; font-weight: bold">val</span> <span style="color: #ffffff; font-weight: bold">endpoints:</span> <span style="color: #ffffff">Pair&lt;Int,</span> <span style="color: #ffffff">Int&gt;</span>
       </pre>
     </td>
-    <td>
+    <td style="border: none">
       <pre style="margin: 0; line-height: 125%; background: transparent">
         <span style="color: #008800; font-style: italic; background-color: #0f140f">// das zu verbindene Knotenpaar</span>
        </pre>
