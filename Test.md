@@ -1,6 +1,6 @@
-<table style="color: white; border-color: black;border-collapse: collapse;border-style:hidden;margin: 0 auto 0 auto; background: #111111; overflow:auto;width:auto;padding:.2em .6em;">
+<table style="color: white; border-collapse: collapse;border-style:hidden;margin: 0 auto 0 auto; background: #111111; overflow:auto;width:auto;padding:.2em .6em;">
   <tr>
-    <td colspan="2" style="text-align: center; border: none">
+    <td colspan="2" style="text-align: center">
       <pre style="margin: 0; line-height: 100%; background: transparent"><span style="color: #fb660a; font-weight: bold">class</span> <span style="color: white;">Edge:</span> <span style="color: #ffffff">Comparable&lt;Edge&gt;</span>
 </pre>
     </td>
