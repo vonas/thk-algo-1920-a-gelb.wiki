@@ -1,16 +1,8 @@
-Die Algorithmen zur Bestimmung minimale Spannbäume die wir behandeln sind **Kruskal** und **Prim**.
-
-Bei beiden Algorithmen handelt es sich um Greedy Algorithmen.<br>
-Greedy Algorithmen zeichnen sich dadurch aus, dass sie anstatt jede Möglichkeit einzeln zu testen, die zum Zeitpunkt der Wahl beste Entscheidung treffen.<br>
-Dadurch schaffen sie es bei komplexen Problemen eine Lösung in endlicher Zeit zu liefern.<br>
-Jedoch berechnen Sie wegen dieser Vorgehensweise jeweils nur ein lokales Optimum, welches nicht unbedingt die global beste Lösung sein muss.
-<br />
-
----
-
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Algorithmen**</p>
 
-Kurze Beschreibung der Gemeinsamkeiten der Algorithmen
+In diesem Abschnitt geht es um die Algorithmen von Prim und Kruskal. Ein wichtiges Merkmal der beiden ist, dass sie unter die Kategorie der sogenannten Greedy-Algorithmen fallen. Darunter versteht man dass, anstatt naiv jede einzelne Möglichkeit durchzugehen und zu überprüfen, man zum gegebenen Zeitpunkt die aktuell beste Entscheidung trifft um so am Ende ein möglichst optimales Ergebnis zu erreichen. Wichtig im Hinterkopf zu behalten ist allerdings dass man mit dieser Methode nur lokale gelegene optimale Lösungen garantieren kann, welche nicht zwingend auch die aus globaler Perspektive beste Lösung sein muss. Der Vorteil dieser Herangehensweise ist jedoch, dass der Aufwand zur Bestimmung des nächsten Schrittes nur von wenigen Parametern abhängt und in der Folge mit wenig Rechenzeit verbunden ist.
+
+<u>Analogie</u>: Das bestimmten des lokalen und globalen Optimums ähnelt der Bestimmung von Extrema in der Analysis. Auch dort sind z.B. Minima vorerst nur als lokale zu betrachten. Erst nach genauer Untersuchung des Graphen kann man feststellen ob diese auch globale sind oder nicht.
 
 <br />
 
