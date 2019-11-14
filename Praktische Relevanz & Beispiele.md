@@ -1,9 +1,10 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Praktische Relevanz & Beispiele**</p>
 
-In der Anwendung werden minimale Spannbäume u.a. für den Entwurf von Computer-, Transport-, Telekommunikations-, Gas-, Stromnetzwerken und Wasserverteilungssysteme eingesetzt. Außerdem können sie auch für das Optimieren von Schaltkreisen in Computerchips, Platinen etc. benutzt werden. Unter anderem unterstützen MSTs die Ähnlichkeit von Datenbestände im Clusteranlyse zu finden, die Bildsegmentierung für Bildregistrierung in
-medizinischen Bereich oder das zusammenfügen von verschiedenen Satellitenbilder in Landkarten,
-das Klassifikationsschema so genannte Taxonomie, um eine erleichtete hierarchische Einordnung der erfassten Daten zu verschaffen.
+Minimale Spannbäume sind in der Praxis für zahlreiche Anwendungsfälle nützlich. Zum Beispiel spielen sie eine unterstützende Rolle beim Entwurf von unter anderem Transport-, Kommunikations- und Stromversorgungsnetzwerken, sowie Systemen zur effizienten Wasserverteilung. In der Elektronik und Computerarchitektur sind diese Art von Bäumen besonders hilfreich, da in Schaltkreisen von Computerchips und Platinen die Länge von Leitern deutlich reduziert werden kann wodurch der totale Widerstand dieser Bauelemente ebenfalls sinkt und im Resultat verringerte Hitzeentwicklung und Stromverbrauch die Folge ist.
 
+Hier eine kleine Geschichte aus vergangener Zeit, welche die überaus große Relevanz minimal spannender Bäume veranschaulichen soll:
+
+Zu mittelalterlicher Zeit war ein König Herr über viele verschiedene Handelsrouten in seinem Reich, doch in plagte ein Problem über die ihn seine Händler andauernd informierten: Aufgrund der kalten Jahreszeit und der heftigen Schneestürme in manchen Gebieten passierte es, dass hin und wieder einige
 
 Im Mittelalter hatte ein König verschiedene Handelsrouten, diese Handelsroute waren mit jede Stadt verbunden. Jedoch wegen der kalte Winterzeit, waren ein paar Handelsrouten mit der Zeitaufwand zu langsam, zu viel Schnee. Da ist der König zum Entschluss gekommen nicht alle Handelsrouten zu benutzen, sondern nur die schnellsten.  
 Es reichte ihm von jeden Dorf zu den andere zu gelangen.
