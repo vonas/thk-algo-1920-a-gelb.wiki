@@ -8,6 +8,8 @@ Zu mittelalterlicher Zeit war ein König Herr über viele verschiedene Handelsro
 
 <u>Abstraktion</u>: Die Städte sind die Knoten, die Handelsrouten die Kanten, und deren Länge ihr jeweiliges Gewicht.
 
+<br />
+
 <table style="margin: 0 auto; border: none; font-family: serif">
 <tr>
 <td style="border: none; text-align: center">
@@ -33,9 +35,11 @@ Zu mittelalterlicher Zeit war ein König Herr über viele verschiedene Handelsro
 </tr>
 </table>
 
-Quelle:
-https://personal.utdallas.edu/~besp/teaching/mst-applications.pdf (letzter Besuch 01.11.2019)
-An Introduction to Mathematical Taxonomy - von G. Dunn, B. S. Everitt (Dover Publications, Inc 2004 original Published by Cambridge University Press 1982) Seite 73-76
+<br />
+
+<p style="text-align: center; font-family: 'Times New Roman', Times, serif;">
+<u>Quellen</u>: Dunn & Everitt, 2004, S. 73-76 und "Applications of minimum spanning trees"
+</p>
 
 <br />
 
