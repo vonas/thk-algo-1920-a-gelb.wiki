@@ -39,9 +39,7 @@ An Introduction to Mathematical Taxonomy - von G. Dunn, B. S. Everitt (Dover Pub
 
 <br />
 
-<p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Praktische Relevanz & Beispiele**</p>
-
-Ein weiteres Beispiel aus Prims Lektüre über seinen Algorithmus:
+---
 
 <table style="margin: 0 auto; border: none; font-family: serif">
 <tr>
