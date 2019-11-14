@@ -4,7 +4,7 @@ Minimale Spannbäume sind in der Praxis für zahlreiche Anwendungsfälle nützli
 
 Hier eine kleine Geschichte aus vergangener Zeit, welche die überaus große Relevanz minimal spannender Bäume veranschaulichen soll:
 
-Zu mittelalterlicher Zeit war ein König Herr über viele verschiedene Handelsrouten in seinem Reich, doch in plagte ein Problem über die ihn seine Händler andauernd informierten: Aufgrund der kalten Jahreszeit und der heftigen Schneestürme in manchen Gebieten passierte es, dass hin und wieder einige
+Zu mittelalterlicher Zeit war ein König Herr über viele verschiedene Handelsrouten in seinem Reich, doch in plagte ein Problem über die ihn seine Händler andauernd informierten: Aufgrund der kalten Jahreszeit und der heftigen Schneestürme in manchen Gebieten passierte es, dass hin und wieder einige Kutschen stecken blieben oder nur sehr langsam voran kamen. Der König nahm die Beschwerden seiner Untertanen zur Kenntnis und setzte sich mit seinen Beratern zusammen um eine Lösung für dieses dringende Problem zu finden. Einer seiner vertrautesten Mathematiker ...
 
 Im Mittelalter hatte ein König verschiedene Handelsrouten, diese Handelsroute waren mit jede Stadt verbunden. Jedoch wegen der kalte Winterzeit, waren ein paar Handelsrouten mit der Zeitaufwand zu langsam, zu viel Schnee. Da ist der König zum Entschluss gekommen nicht alle Handelsrouten zu benutzen, sondern nur die schnellsten.  
 Es reichte ihm von jeden Dorf zu den andere zu gelangen.
