@@ -4,14 +4,9 @@ Minimale Spannbäume sind in der Praxis für zahlreiche Anwendungsfälle nützli
 
 Hier eine kleine Geschichte aus vergangener Zeit, welche die überaus große Relevanz minimal spannender Bäume veranschaulichen soll:
 
-Zu mittelalterlicher Zeit war ein König Herr über viele verschiedene Handelsrouten in seinem Reich, doch in plagte ein Problem über die ihn seine Händler andauernd informierten: Aufgrund der kalten Jahreszeit und der heftigen Schneestürme in manchen Gebieten passierte es, dass hin und wieder einige Kutschen stecken blieben oder nur sehr langsam voran kamen. Der König nahm die Beschwerden seiner Untertanen zur Kenntnis und setzte sich mit seinen Beratern zusammen um eine Lösung für dieses dringende Problem zu finden. Einer seiner vertrautesten Mathematiker ...
+Zu mittelalterlicher Zeit war ein König Herr über viele verschiedene Handelsrouten in seinem Reich, doch in plagte ein Problem über die ihn seine Händler andauernd informierten: Aufgrund der regnerischen Jahreszeit und der schlecht gepflasterten Straßen in manchen Gebieten, passierte es, dass hin und wieder einige Kutschen stecken blieben oder nur sehr schwerlich voran kamen. Der König nahm die Beschwerden seiner Untertanen zur Kenntnis und setzte sich mit seinen Beratern zusammen um eine Lösung für dieses dringende Problem zu finden. Es war klar dass einige Straßen erneuert und gepflastert werden mussten, nur war sich niemand sicher wie man dies bewerkstelligen sollte ohne allzu viel des hart erarbeiteten Golds zu investieren. Außer dem vertrauten Mathematiker, er war sich seiner bewusst und schlug vor so wenige Straßen wie möglich zu pflastern, aber immer noch so viele dass alle Städte sicher über einen gut passierbaren Weg erreicht werden können. Um die Kosten gering zu halten sollten nur die Straßen bearbeitet werden welche am kürzesten sind.
 
-Im Mittelalter hatte ein König verschiedene Handelsrouten, diese Handelsroute waren mit jede Stadt verbunden. Jedoch wegen der kalte Winterzeit, waren ein paar Handelsrouten mit der Zeitaufwand zu langsam, zu viel Schnee. Da ist der König zum Entschluss gekommen nicht alle Handelsrouten zu benutzen, sondern nur die schnellsten.  
-Es reichte ihm von jeden Dorf zu den andere zu gelangen.
-
-Seine Beratern sollen sich jetzt überlegen, welche Handelsrouten am Schnellsten waren und keine Zeitaufwand sind. Die Beratern setzen sich nun zusammen und überlegen sich jetzt, welche Routen die schnellste ist. 
-Nun kommt unsere Graphentheorie an Spiel: Die Handelsrouten sehen wir als Kanten an und die Städte die Knoten. Jede Kante hat ein Gewicht zugeordnet, diese Gewicht bedeutet bei unseren Beispiel wie lange diese Strecke dauert. 
-Diese Graph wird dann zu einen Teilgraph der zusammenhängend ist (man soll ja immer noch alle Städte besuchen können) mit den geringsten Zeitaufwand.
+<u>Abstraktion</u>: Die Städte sind die Knoten, die Handelsrouten die Kanten, und deren Länge ihr jeweiliges Gewicht.
 
 ![beispielAlle](beispielAlle.png)
 
