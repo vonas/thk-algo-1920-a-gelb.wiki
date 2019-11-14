@@ -8,7 +8,7 @@ Ein Graph ist ein abstrakter Datentyp in der Graphentheorie, der aus einer endli
 
 Graphen verfügen über verschiedene Eigenschaften und werden u.a. unterteilt in *gerichtet/ungerichtet*, *ungewichtet/gewichtet*, *zussamenhängend/nicht-zusammenhängend* und *zyklisch/azyklisch*.
 
-Bei einem *gerichteten Graphen* zeigen die Kanten in eine Richtung (->), wobei die Kanten eines *ungerichteten Graphen* ohne Pfeile dargestellt werden jedoch immer bidirektional sind.<br>
+Bei einem *gerichteten Graphen* zeigen die Kanten in eine Richtung (->), wobei die Kanten eines *ungerichteten Graphen* ohne Pfeile dargestellt werden, somit also immer bidirektional sind.<br>
 Die Kanten eines *gewichteten Graphen* verfügen wie der Name schon sagt über ein Gewicht (Wert/Kosten).<br>
 Bei einem *zusammenhängenden Graphen* sind alle Knoten verbunden, es gibt also keine isolierten Knoten oder mehrere, isolierte Bäume.<br>
 Ein *azyklischer Graph* besitzt keine Zykel (Kreise).
