@@ -25,8 +25,4 @@
 <td style="padding-bottom: 0; border: none; text-align: right">[[Literatur]]</td>
 <td style="padding-bottom: 0; border: none">Literaturliste der Recherche</td>
 </tr>
-<tr>
-<td style="padding-bottom: 0; border: none; text-align: right">[[Literraturverzeichnis]]</td>
-<td style="padding-bottom: 0; border: none">Literraturverzeichnis</td>
-</tr>
 </table>
