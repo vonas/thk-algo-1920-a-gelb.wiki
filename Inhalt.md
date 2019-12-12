@@ -22,8 +22,8 @@
 <td style="padding-bottom: 0; border: none">Dokumentation der Implementierung</td>
 </tr>
 <tr>
-<td style="padding-bottom: 0; border: none; text-align: right">[[Literaturliste]]</td>
-<td style="padding-bottom: 0; border: none">Literaturlist der Recherche</td>
+<td style="padding-bottom: 0; border: none; text-align: right">[[Literatur]]</td>
+<td style="padding-bottom: 0; border: none">Literaturliste der Recherche</td>
 </tr>
 <tr>
 <td style="padding-bottom: 0; border: none; text-align: right">[[Literraturverzeichnis]]</td>
