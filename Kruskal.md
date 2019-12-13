@@ -57,3 +57,15 @@ Mehr können wir nicht markieren, da wir alle markiert haben ohne ein Zyklus zu 
 <img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/kruskal7.png" style="width:500px;" alt="kruskal7"/>
 
 Hier ist unser Teilgraph. Das sind alle Knoten die wir für diesen Algorithmus gefunden haben.
+
+<table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
+<tr>
+<td style="border: none; padding: 0">
+[
+<div style="font-size: 80%; padding: 0.25em">
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;ADT Graph&nbsp;
+</div>
+](../Graph)
+</td>
+</tr>
+</table>
