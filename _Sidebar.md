@@ -15,7 +15,6 @@
 &emsp;**∙** **[Priority Queue](../Priority Queue)**  
 &emsp;**∙** **[Union-Find](../Union-Find)**  
 **[<u>Implementierung</u>](../Implementierung)**  
-**[<u>Fazit</u>](../Fazit)**
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
