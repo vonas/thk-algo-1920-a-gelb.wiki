@@ -19,5 +19,4 @@
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
-**[Literaturverzeichnis](../Literatur)**  
-&emsp;**∙** **[Weitere Quellen](../Quellen)**
+**[Literaturverzeichnis](../Literatur)**
