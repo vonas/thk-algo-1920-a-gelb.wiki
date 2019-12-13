@@ -14,7 +14,7 @@
 <td style="padding-bottom: 0; border: none">Grundlagen zu Spannbäumen und Algorithmen</td>
 </tr>
 <tr>
-<td style="padding-bottom: 0; border: none; text-align: right">[Hauptteil](Algorithmen)</td>
+<td style="padding-bottom: 0; border: none; text-align: right">[[Hauptteil|Algorithmen]]</td>
 <td style="padding-bottom: 0; border: none">Hauptteil der Recherche</td>
 </tr>
 <tr>
