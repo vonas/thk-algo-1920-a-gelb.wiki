@@ -3,7 +3,7 @@
 Nach der Bearbeitung des Themas "Minimale Spannbäume", weiß man...
 
 * Was ist ein minimaler Spannbaum?
-* Wo setzt man sie in der Praxis ein?
-* Vorraussetzungen und Eigenschaften für die Ermittlung eines MST
+* Was sind die Vorraussetzungen um einen MST zu ermitteln?
+* Wo setzt man MSTs in der Praxis ein?
 * Die Algorithmen Prim und Kruskal und wie sie sich unterscheiden
-* Für die Algorithmen relevante Datenstrukturen Graph, Priority Queue, Union Find
+* Für die Algorithmen relevante Datenstrukturen (Graph, Priority Queue, Union Find)
