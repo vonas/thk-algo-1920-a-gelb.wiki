@@ -5,6 +5,7 @@
 
 **[<u>Einleitung</u>](../Einleitung)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
+**[<u>Lernziele</u>](../Lernziele)**  
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Praktische Relevanz & Beispiele)**  
 **[<u>Algorithmen</u>](../Algorithmen)**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
@@ -14,7 +15,6 @@
 &emsp;**∙** **[Priority Queue](../Priority Queue)**  
 &emsp;**∙** **[Union-Find](../Union-Find)**  
 **[<u>Implementierung</u>](../Implementierung)**  
-**[<u>Lernziele</u>](../Lernziele)**  
 **[<u>Fazit</u>](../Fazit)**
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
