@@ -4,8 +4,8 @@
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
 **[<u>Einleitung</u>](../Einleitung)**  
+&emsp;**∙** **[Lernziele](../Lernziele)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
-**[<u>Lernziele</u>](../Lernziele)**  
 &emsp;**∙** **[Praktische Relevanz & Beispiele](../Praktische Relevanz & Beispiele)**  
 **[<u>Algorithmen</u>](../Algorithmen)**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
