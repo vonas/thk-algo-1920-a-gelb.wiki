@@ -1,9 +1,5 @@
 <p style="text-align: center; font-size: 125%; color: #777; border-bottom: 1px solid #eee">**Graph (Abstrakter Datentyp)**</p>
 
-**<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
-* Bilder zur Veranschaulichung einfügen
-* Grad, Pfad, Baum, Sub-Graph, Spannbaum erläutern
-
 Ein Graph ist ein abstrakter Datentyp in der Graphentheorie, der aus einer endlichen Menge von **Knoten** und **Kanten** (Verbindungen zweier Knoten) besteht.
 
 Graphen verfügen über verschiedene Eigenschaften und werden u.a. unterteilt in *gerichtet/ungerichtet*, *ungewichtet/gewichtet*, *zussamenhängend/nicht-zusammenhängend* und *zyklisch/azyklisch*.
@@ -22,8 +18,6 @@ Ein Graph lässt sich durch eine Adjazenzliste oder Adjazenzmatrix darstellen.
 Bei einer Adjazenzliste gibt es für jeden Knoten eine Liste mit ausgehenden Kanten.<br>
 Die Adjazenzmatrix besitzt für jeden Knoten eine Zeile und eine Spalte. Besteht eine Verbindung zu einem Knoten wird in der jeweiligen Stelle eine 1 eingetragen oder das Gewicht bei gewichteten Graphen.
 
-
-**<span style="color: pink; background-color: #555; padding: 3px; border-radius: 5px">NOTE</span>**
 
 <br />
 
