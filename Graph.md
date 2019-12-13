@@ -26,9 +26,9 @@ Die Adjazenzmatrix besitzt für jeden Knoten eine Zeile und eine Spalte. Besteht
 <td style="border: none; padding: 0">
 [
 <div style="font-size: 80%; padding: 0.25em">
-<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;ADT Priortiy Queue&nbsp;
+<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;ADT Priority Queue&nbsp;
 </div>
-](../Priortiy Queue)
+](../Priority Queue)
 </td>
 </tr>
 </table>
