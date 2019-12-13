@@ -13,17 +13,3 @@
 * <div style="line-height: 1.5; font-family: serif;">"Applications of minimum spanning trees". Abgerufen am 01.11.2019, von https://personal.utdallas.edu/~besp/teaching/mst-applications.pdf</div>
 
 <br />
-
-<table style="margin: 0 auto 0 auto; border-right: none; background-color: rgb(0, 0, 0, 0.01)">
-<tr>
-<td style="border: none; padding: 0">
-[
-<div style="font-size: 80%; padding: 0.25em">
-<span style="font-size: 125%; padding: 0 0.25em 0 0.25em">→</span>&nbsp;Weitere Quellen&nbsp;
-</div>
-](../Quellen)
-</td>
-</tr>
-</table>
-
-<br />
