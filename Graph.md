@@ -32,9 +32,3 @@ Die Adjazenzmatrix besitzt für jeden Knoten eine Zeile und eine Spalte. Besteht
 </td>
 </tr>
 </table>
-
----
-
-* Was sind die relevanten Fakten die man über Ihr Thema wissen sollte?
-* Welche Konzepte müssen verstanden sein?
-* Themenspezifisch relevante Lernziele
