@@ -18,9 +18,6 @@ Man wählt dann von dem Startpunkt genau die Kante mit den geringsten Wert um de
 Graph zu verbinden. Diese Schema wiederholt man bis alle Knoten verbunden sind. Aber man muss aufpassen, es
 darf kein Zyklus entstehen. 
 
-**<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
-- Anhand des Beispiels erläutern wie der Algorithmus funktioniert
-
 <br />
 
 <table style="margin: 0 auto; border: none; font-family: serif">
