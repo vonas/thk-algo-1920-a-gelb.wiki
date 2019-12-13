@@ -30,8 +30,6 @@ Algorithmische Graphentheorie 4.Auflage (Volker Turau, Christopher Weyer - 2015 
 Algorithmen  - Eine Einführung 4. Auflage (Thomas H. Cormen ,  Charles E. Leiserson, Ronald Rivest, Clifford Stein  - 2013 Oldenbourg Wissenschaftsverlag GmbH)
 https://www-m9.ma.tum.de/graph-algorithms/mst-kruskal/index_de.html  -  letzer Besuch: 01.11.2019 18:00
 
-**<span style="color: yellow; background-color: #555; padding: 3px; border-radius: 5px">TODO</span>**
-
 <img src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/wiki/_blob/kruskal1.png" style="width:500px;" alt="kruskal1"/>
 
 Das hier ist unser Graph. Um den Algorithmus von Kruskal anzuwenden müssen wir von den niedrigsten Gewicht anfangen.
