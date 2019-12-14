@@ -38,7 +38,7 @@ Die interessanteste Funktionalität unseres Programms besteht aber wohl darin da
 <tr>
 <th style="min-width: 165px"></th>
 <th style="min-width: 110px">Taste</th>
-<th style="min-width: 140px">Aktion</th>
+<th style="min-width: 130px">Aktion</th>
 <th>Beschreibung</th>
 </tr>
 <tr>
