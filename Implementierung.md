@@ -10,7 +10,7 @@ Beim ersten Start des Programms öffnet sich folgendes Fenster:
 <tr>
 <td style="border: none; text-align: center; padding-top: 0px; padding-bottom: 0px">
 <div>
-<img style="padding: 1em auto 1em auto" alt="Abb. 1" src="https://i.imgur.com/RjWbbdt.png"></img>
+<img style="padding: 1em auto 1em auto" alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/wiki/initial-window.png"></img>
 <div style="padding: 0 4em; text-align: center"></div>
 </div>
 </td>
