@@ -86,3 +86,15 @@ Die interessanteste Funktionalität unseres Programms besteht aber wohl darin da
 </table>
 
 **Weitere Funktionen**: Für den Fall dass ein Gewichts-Label an einer ungünstigen Stelle sein sollte, es z.B. mit einem anderen überlappt, dann ist es möglich dieses zu verschieben, genauso wie man einen Knoten verschieben kann. Außerdem kann man den gesamten Graphen verschieben indem man mit der Maus an einer leeren Stelle zieht.
+
+---
+
+<table style="margin: 0 auto; border: none; font-family: serif"
+<tr>
+<td style="border: none; text-align: center">
+<div>
+<img alt="Abb. 1" src="https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/blob/master/docs/readme/6-prims-algorithmus.png?raw=true"></img>
+</div>
+</td>
+</tr>
+</table>
