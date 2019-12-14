@@ -18,7 +18,7 @@
 <td style="padding-bottom: 0; border: none">Hauptteil der Recherche</td>
 </tr>
 <tr>
-<td style="padding-bottom: 0; border: none; text-align: right">[[Dokumentation der Implementierung]]</td>
+<td style="padding-bottom: 0; border: none; text-align: right">[[Implementierung]]</td>
 <td style="padding-bottom: 0; border: none">Dokumentation der Implementierung</td>
 </tr>
 <tr>
