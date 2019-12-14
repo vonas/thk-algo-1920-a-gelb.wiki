@@ -6,7 +6,7 @@
 **[<u>Einleitung</u>](../Einleitung)**  
 &emsp;**∙** **[Lernziele](../Lernziele)**  
 &emsp;**∙** **[Grundlagen](../Grundlagen)**  
-&emsp;**∙** **[Praktische Relevanz & Beispiele](../Praktische Relevanz & Beispiele)**  
+&emsp;**∙** **[Praktische Relevanz & Beispiele](../Praxis & Beispiele)**  
 **[<u>Algorithmen</u>](../Algorithmen)**  
 &emsp;**∙** **[Robert C. Prim](../Prim)**  
 &emsp;**∙** **[Joseph B. Kruskal](../Kruskal)**  
