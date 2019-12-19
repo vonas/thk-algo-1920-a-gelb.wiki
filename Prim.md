@@ -1,5 +1,5 @@
 <p>
-Prim hingegen arbeitet ***knotenbasiert***. Zuerst wird für den zu erzeugenden minimalen Spammbaum **T** ein Wurzelknoten bestimmt, welcher der Startpunkt des Algorithmus ist.<br>
+Prim hingegen arbeitet ***knotenbasiert***. Zuerst wird für den zu erzeugenden minimalen Spannbaum **T** ein Wurzelknoten bestimmt, welcher der Startpunkt des Algorithmus ist.<br>
 Bei jedem Schritt wird die günstigste der in **T** vorhandenen Knoten ausgehenden Kanten ausgewählt, die einen Knoten verbindet der noch nicht in **T** enthalten ist.<br>
 Das wird wiederholt bis **T** alle Knoten enthält.
 </p>
