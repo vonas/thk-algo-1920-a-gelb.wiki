@@ -13,7 +13,6 @@
 **<span style="color: #777"><u>Abstrakte Datentypen (ADTs)</u></span>**  
 &emsp;**∙** **[Graph](../Graph)**  
 &emsp;**∙** **[Priority Queue](../Priority Queue)**  
-&emsp;**∙** **[Union-Find](../Union-Find)**  
 **[<u>Implementierung</u>](../Implementierung)**  
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
