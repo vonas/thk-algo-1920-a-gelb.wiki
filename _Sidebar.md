@@ -18,4 +18,5 @@
 
 <p style="width: 100%; border-bottom: 1px solid #eee"></p>
 
-**[Literaturverzeichnis](../Literatur)**
+**[Literaturverzeichnis](../Literatur)**  
+**[Handout](https://git.gm.fh-koeln.de/ALGO_2019_2020/A_Gelb_ALGO1920/raw/master/docs/Handout.pdf)**
