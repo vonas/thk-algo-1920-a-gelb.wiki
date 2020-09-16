@@ -20,33 +20,33 @@ Leider ist sehr viel Redundanz nötig um u.a. unten stehende Tabelle zu formatie
 <table style="border: none; margin: 0 auto 0 auto">
 <tr>
 <td style="padding: 0px; border: none; text-align: right">
-<span style="color: #999">**Igor**</span>&nbsp;
+<span style="color: #999">****</span>&nbsp;
 </td>
-<td style="padding: 0px; border: none">*Queiroz da Silva*</td>
+<td style="padding: 0px; border: none">**</td>
 </tr>
 <tr>
 <td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
-<span style="color: #999">**Tom**<span style="color: #999">&nbsp;
+<span style="color: #999">****<span style="color: #999">&nbsp;
 </td>
-<td style="padding: 0px; padding-top: 1px; border: none">*Schneider*</td>
+<td style="padding: 0px; padding-top: 1px; border: none">**</td>
 </tr>
 <tr>
 <td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
-<span style="color: #999">**Jennifer**</span> Sarah&nbsp;
+<span style="color: #999">****</span> &nbsp;
 </td>
-<td style="padding: 0px; padding-top: 1px; border: none">*Sümnik*</td>
+<td style="padding: 0px; padding-top: 1px; border: none">**</td>
 </tr>
 <tr>
 <td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
-Tadeg <span style="color: #999">**Jonas**</span>&nbsp;
+ <span style="color: #999">****</span>&nbsp;
 </td>
-<td style="padding: 0px; padding-top: 1px; border: none">*van den Berg*</td>
+<td style="padding: 0px; padding-top: 1px; border: none">**</td>
 </tr>
 <tr>
 <td style="padding: 0px; padding-top: 1px; border: none; text-align: right">
-<span style="color: #999">**Edis**</span>&nbsp;
+<span style="color: #999">****</span>&nbsp;
 </td>
-<td style="padding: 0px; padding-top: 1px; border: none">*Vilja*</td>
+<td style="padding: 0px; padding-top: 1px; border: none">**</td>
 </tr>
 </table>
 </div>
